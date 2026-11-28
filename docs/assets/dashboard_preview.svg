@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141a17"/>
+      <stop offset="100%" stop-color="#0f1412"/>
+    </linearGradient>
+
+    <!-- Card Gradient -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2420"/>
+      <stop offset="100%" stop-color="#161c19"/>
+    </linearGradient>
+
+    <!-- Accent Gradients -->
+    <linearGradient id="plum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d391c3"/>
+      <stop offset="100%" stop-color="#7a3b69"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4bb582"/>
+      <stop offset="100%" stop-color="#2f7d57"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0a43a"/>
+      <stop offset="100%" stop-color="#9b6c1a"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e06a6a"/>
+      <stop offset="100%" stop-color="#a83b3b"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="20" y="20" width="1060" height="580" rx="16" fill="url(#winBg)" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <!-- Window Titlebar -->
+  <rect x="20" y="20" width="1060" height="48" rx="16" fill="#18201c"/>
+  <rect x="20" y="52" width="1060" height="16" fill="#18201c"/>
+  <line x1="20" y1="68" x2="1080" y2="68" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="48" cy="44" r="6" fill="#e06a6a"/>
+  <circle cx="68" cy="44" r="6" fill="#e0a43a"/>
+  <circle cx="88" cy="44" r="6" fill="#4bb582"/>
+
+  <!-- Search / Address Pill -->
+  <rect x="360" y="32" width="380" height="24" rx="6" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+  <text x="550" y="48" font-family="-apple-system, sans-serif" font-size="11" font-weight="500" fill="#8f9a93" text-anchor="middle">https://poliscope.internal/dashboard#global</text>
+
+  <!-- Left Sidebar Nav -->
+  <rect x="20" y="68" width="180" height="532" fill="#121815"/>
+  <line x1="200" y1="68" x2="200" y2="600" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
+
+  <!-- Nav Items -->
+  <g transform="translate(36, 92)">
+    <rect x="0" y="0" width="148" height="34" rx="8" fill="rgba(211, 145, 195, 0.15)" stroke="rgba(211, 145, 195, 0.3)" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4" fill="#d391c3"/>
+    <text x="32" y="21" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Global Overview</text>
+
+    <text x="32" y="59" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Country Explorer</text>
+    <text x="32" y="95" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Trends &amp; OLS</text>
+    <text x="32" y="131" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Predict Engine</text>
+    <text x="32" y="167" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Compare Matrix</text>
+    <text x="32" y="203" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Evaluation</text>
+    <text x="32" y="239" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#8f9a93">Data Pipeline</text>
+  </g>
+
+  <!-- Main Content Viewport -->
+  <!-- Header Bar Inside Dashboard -->
+  <g transform="translate(224, 88)">
+    <text x="0" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#ffffff">Global Institutional Risk Spectrum</text>
+    <text x="0" y="38" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#8f9a93">40 sovereign entities tracked across 28-year longitudinal World Bank WGI series</text>
+  </g>
+
+  <!-- Card 1: Continuous Beeswarm Scale -->
+  <g transform="translate(224, 140)">
+    <rect width="832" height="175" rx="12" fill="url(#cardBg)" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+    
+    <!-- Title & Legend -->
+    <text x="18" y="26" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Every Country on One Scale</text>
+    <text x="18" y="42" font-family="-apple-system, sans-serif" font-size="11" font-weight="400" fill="#8f9a93">Institutional Governance Stability [-2.5 to +2.5]</text>
+
+    <!-- Spectrum Background Bands -->
+    <rect x="18" y="56" width="230" height="96" rx="6" fill="rgba(224, 106, 106, 0.08)" stroke="rgba(224, 106, 106, 0.2)" stroke-width="1"/>
+    <text x="28" y="72" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#e06a6a">High Risk</text>
+
+    <rect x="254" y="56" width="280" height="96" rx="6" fill="rgba(224, 164, 58, 0.08)" stroke="rgba(224, 164, 58, 0.2)" stroke-width="1"/>
+    <text x="264" y="72" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#e0a43a">Moderate</text>
+
+    <rect x="540" y="56" width="274" height="96" rx="6" fill="rgba(75, 181, 130, 0.08)" stroke="rgba(75, 181, 130, 0.2)" stroke-width="1"/>
+    <text x="550" y="72" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#4bb582">Low Risk</text>
+
+    <!-- Axis Guides -->
+    <line x1="18" y1="126" x2="814" y2="126" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="133" y="146" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#8f9a93">-2.0</text>
+    <text x="394" y="146" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#8f9a93">0.0</text>
+    <text x="677" y="146" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#8f9a93">+1.5</text>
+
+    <!-- Beeswarm Dots (Countries) -->
+    <!-- High Risk Dots -->
+    <circle cx="70" cy="100" r="14" fill="#171d1a" stroke="#e06a6a" stroke-width="2"/>
+    <text x="70" y="104" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">NG</text>
+
+    <circle cx="95" cy="85" r="14" fill="#171d1a" stroke="#e06a6a" stroke-width="2"/>
+    <text x="95" y="89" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">UA</text>
+
+    <circle cx="125" cy="110" r="14" fill="#171d1a" stroke="#e06a6a" stroke-width="2"/>
+    <text x="125" y="114" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">PK</text>
+
+    <circle cx="155" cy="92" r="14" fill="#171d1a" stroke="#e06a6a" stroke-width="2"/>
+    <text x="155" y="96" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">IQ</text>
+
+    <!-- Moderate Risk Dots -->
+    <circle cx="310" cy="90" r="15" fill="#171d1a" stroke="#e0a43a" stroke-width="2"/>
+    <text x="310" y="94" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">NP</text>
+
+    <circle cx="342" cy="108" r="14" fill="#171d1a" stroke="#e0a43a" stroke-width="2"/>
+    <text x="342" y="112" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">IN</text>
+
+    <circle cx="380" cy="88" r="14" fill="#171d1a" stroke="#e0a43a" stroke-width="2"/>
+    <text x="380" y="92" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">BR</text>
+
+    <circle cx="410" cy="112" r="14" fill="#171d1a" stroke="#e0a43a" stroke-width="2"/>
+    <text x="410" y="116" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">CN</text>
+
+    <circle cx="445" cy="94" r="14" fill="#171d1a" stroke="#e0a43a" stroke-width="2"/>
+    <text x="445" y="98" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">ID</text>
+
+    <!-- Low Risk Dots -->
+    <circle cx="590" cy="96" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="590" y="100" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">US</text>
+
+    <circle cx="620" cy="112" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="620" y="116" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">GB</text>
+
+    <circle cx="652" cy="88" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="652" y="92" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">DE</text>
+
+    <circle cx="686" cy="106" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="686" y="110" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">JP</text>
+
+    <circle cx="720" cy="90" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="720" y="94" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">SG</text>
+
+    <circle cx="754" cy="110" r="14" fill="#171d1a" stroke="#4bb582" stroke-width="2"/>
+    <text x="754" y="114" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">NO</text>
+  </g>
+
+  <!-- Lower Split Row: 2 Diagnostic Cards -->
+  <!-- Card 2: 5-Axis Radar Benchmark -->
+  <g transform="translate(224, 330)">
+    <rect width="404" height="250" rx="12" fill="url(#cardBg)" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+    <text x="18" y="26" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Relative Positioning Radar</text>
+    <text x="18" y="42" font-family="-apple-system, sans-serif" font-size="11" font-weight="400" fill="#8f9a93">Nepal (NPL) vs. 50th Percentile Peer Median</text>
+
+    <!-- Radar Geometry (Pentagon) -->
+    <g transform="translate(202, 145)">
+      <!-- Radar Grids -->
+      <polygon points="0,-70 66,-21 41,56 -41,56 -66,-21" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <polygon points="0,-48 45,-15 28,39 -28,39 -45,-15" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <polygon points="0,-24 23,-8 14,19 -14,19 -23,-8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <!-- Peer Median Benchmark Line (Dashed) -->
+      <polygon points="0,-35 33,-11 21,28 -21,28 -33,-11" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+      <!-- Target Nation Polygon (Plum) -->
+      <polygon points="0,-28 42,-8 16,42 -12,32 -25,-12" fill="rgba(211, 145, 195, 0.25)" stroke="#d391c3" stroke-width="2"/>
+      
+      <!-- Axis Labels -->
+      <text x="0" y="-78" font-family="-apple-system, sans-serif" font-size="9" font-weight="600" fill="#8f9a93" text-anchor="middle">Stability</text>
+      <text x="76" y="-18" font-family="-apple-system, sans-serif" font-size="9" font-weight="600" fill="#8f9a93" text-anchor="start">GDP / cap</text>
+      <text x="46" y="68" font-family="-apple-system, sans-serif" font-size="9" font-weight="600" fill="#8f9a93" text-anchor="start">Low Inflation</text>
+      <text x="-46" y="68" font-family="-apple-system, sans-serif" font-size="9" font-weight="600" fill="#8f9a93" text-anchor="end">Unemployment</text>
+      <text x="-76" y="-18" font-family="-apple-system, sans-serif" font-size="9" font-weight="600" fill="#8f9a93" text-anchor="end">Population</text>
+    </g>
+  </g>
+
+  <!-- Card 3: What-If Stress Testing Simulator -->
+  <g transform="translate(644, 330)">
+    <rect width="412" height="250" rx="12" fill="url(#cardBg)" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+    <text x="18" y="26" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">What-If Macroeconomic Stress Testing</text>
+    <text x="18" y="42" font-family="-apple-system, sans-serif" font-size="11" font-weight="400" fill="#8f9a93">Random Forest 2025 Horizon Forecast Engine</text>
+
+    <!-- Gauge / Metric Box -->
+    <rect x="18" y="58" width="180" height="74" rx="8" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
+    <text x="32" y="78" font-family="-apple-system, sans-serif" font-size="11" font-weight="500" fill="#8f9a93">Predicted Stability (2025)</text>
+    <text x="32" y="112" font-family="-apple-system, sans-serif" font-size="28" font-weight="800" fill="#e0a43a">-0.82</text>
+    <rect x="118" y="92" width="68" height="20" rx="10" fill="rgba(224, 164, 58, 0.15)"/>
+    <text x="152" y="106" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#e0a43a" text-anchor="middle">Moderate</text>
+
+    <!-- Model Stats -->
+    <rect x="210" y="58" width="184" height="74" rx="8" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
+    <text x="224" y="78" font-family="-apple-system, sans-serif" font-size="11" font-weight="500" fill="#8f9a93">Model Benchmark</text>
+    <text x="224" y="98" font-family="-apple-system, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Random Forest Regressor</text>
+    <text x="224" y="116" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4bb582">MAE 0.184 · RMSE 0.248 · R² 0.91</text>
+
+    <!-- Shock Dial Sliders -->
+    <g transform="translate(18, 150)">
+      <!-- Slider 1 -->
+      <text x="0" y="12" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#8f9a93">Inflation Shock: <tspan fill="#ffffff" font-weight="700">+3.5 pp</tspan></text>
+      <rect x="0" y="18" width="376" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+      <rect x="0" y="18" width="220" height="6" rx="3" fill="url(#plum)"/>
+      <circle cx="220" cy="21" r="7" fill="#ffffff" stroke="#7a3b69" stroke-width="2"/>
+
+      <!-- Slider 2 -->
+      <text x="0" y="44" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#8f9a93">Unemployment Shift: <tspan fill="#ffffff" font-weight="700">+1.2 pp</tspan></text>
+      <rect x="0" y="50" width="376" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+      <rect x="0" y="50" width="160" height="6" rx="3" fill="url(#amber)"/>
+      <circle cx="160" cy="53" r="7" fill="#ffffff" stroke="#e0a43a" stroke-width="2"/>
+
+      <!-- Preset Pills -->
+      <rect x="0" y="70" width="80" height="22" rx="6" fill="rgba(255,255,255,0.06)"/>
+      <text x="40" y="85" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#8f9a93" text-anchor="middle">Recession</text>
+
+      <rect x="88" y="70" width="94" height="22" rx="6" fill="rgba(211,145,195,0.2)" stroke="rgba(211,145,195,0.4)" stroke-width="1"/>
+      <text x="135" y="85" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#d391c3" text-anchor="middle">Inflation Shock</text>
+
+      <rect x="190" y="70" width="86" height="22" rx="6" fill="rgba(255,255,255,0.06)"/>
+      <text x="233" y="85" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#8f9a93" text-anchor="middle">High Growth</text>
+    </g>
+  </g>
+</svg>

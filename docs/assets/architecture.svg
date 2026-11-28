@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121815"/>
+      <stop offset="100%" stop-color="#0d1210"/>
+    </linearGradient>
+
+    <!-- Card Backgrounds -->
+    <linearGradient id="stepBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2723"/>
+      <stop offset="100%" stop-color="#161d1a"/>
+    </linearGradient>
+
+    <!-- Accents -->
+    <linearGradient id="pGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d391c3"/>
+      <stop offset="100%" stop-color="#8b3a75"/>
+    </linearGradient>
+    <linearGradient id="gGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4bb582"/>
+      <stop offset="100%" stop-color="#2f7d57"/>
+    </linearGradient>
+    <linearGradient id="aGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0a43a"/>
+      <stop offset="100%" stop-color="#b87a1a"/>
+    </linearGradient>
+    <linearGradient id="bGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Container Box -->
+  <rect x="10" y="10" width="1080" height="340" rx="16" fill="url(#archBg)" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5" filter="url(#cardShadow)"/>
+
+  <!-- Subtitle / Flow Header -->
+  <text x="40" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#4bb582" letter-spacing="0.08em">END-TO-END DATA FLOW</text>
+  <text x="40" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#ffffff">How PoliScope Works</text>
+
+  <!-- Flow Steps (4 Connected Pillars) -->
+
+  <!-- STEP 1: DATA INGESTION -->
+  <g transform="translate(40, 100)">
+    <rect width="220" height="210" rx="12" fill="url(#stepBg)" stroke="rgba(96, 165, 250, 0.25)" stroke-width="1.5"/>
+    <!-- Step Badge -->
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="rgba(96, 165, 250, 0.15)"/>
+    <text x="30" y="35" font-family="-apple-system, sans-serif" font-size="13" font-weight="800" fill="#60a5fa" text-anchor="middle">1</text>
+    <text x="54" y="34" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Data Ingestion</text>
+
+    <!-- Content Items -->
+    <g transform="translate(16, 62)">
+      <circle cx="6" cy="6" r="3" fill="#60a5fa"/>
+      <text x="16" y="10" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">World Bank WGI</text>
+      <text x="16" y="24" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">1996–2023 Stability scores</text>
+
+      <circle cx="6" cy="46" r="3" fill="#60a5fa"/>
+      <text x="16" y="50" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Macro Indicators</text>
+      <text x="16" y="64" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">GDP, Inflation, Jobs, Pop</text>
+
+      <circle cx="6" cy="86" r="3" fill="#60a5fa"/>
+      <text x="16" y="90" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Custom CSV Upload</text>
+      <text x="16" y="104" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Drag-and-drop proprietary data</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <g transform="translate(272, 195)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#60a5fa" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="20,-4 28,0 20,4" fill="#60a5fa"/>
+  </g>
+
+  <!-- STEP 2: CLEANING & PREP -->
+  <g transform="translate(312, 100)">
+    <rect width="220" height="210" rx="12" fill="url(#stepBg)" stroke="rgba(224, 164, 58, 0.25)" stroke-width="1.5"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="rgba(224, 164, 58, 0.15)"/>
+    <text x="30" y="35" font-family="-apple-system, sans-serif" font-size="13" font-weight="800" fill="#e0a43a" text-anchor="middle">2</text>
+    <text x="54" y="34" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Clean &amp; Prep</text>
+
+    <g transform="translate(16, 62)">
+      <circle cx="6" cy="6" r="3" fill="#e0a43a"/>
+      <text x="16" y="10" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Schema Detection</text>
+      <text x="16" y="24" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Auto handles Wide vs Tidy</text>
+
+      <circle cx="6" cy="46" r="3" fill="#e0a43a"/>
+      <text x="16" y="50" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Smart Imputation</text>
+      <text x="16" y="64" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Spline &amp; linear filling</text>
+
+      <circle cx="6" cy="86" r="3" fill="#e0a43a"/>
+      <text x="16" y="90" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Outlier Detection</text>
+      <text x="16" y="104" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Winsorizes hyperinflation</text>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <g transform="translate(544, 195)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#e0a43a" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="20,-4 28,0 20,4" fill="#e0a43a"/>
+  </g>
+
+  <!-- STEP 3: PREDICTION ENGINE -->
+  <g transform="translate(584, 100)">
+    <rect width="220" height="210" rx="12" fill="url(#stepBg)" stroke="rgba(211, 145, 195, 0.3)" stroke-width="1.5"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="rgba(211, 145, 195, 0.15)"/>
+    <text x="30" y="35" font-family="-apple-system, sans-serif" font-size="13" font-weight="800" fill="#d391c3" text-anchor="middle">3</text>
+    <text x="54" y="34" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">ML Predictor</text>
+
+    <g transform="translate(16, 62)">
+      <circle cx="6" cy="6" r="3" fill="#d391c3"/>
+      <text x="16" y="10" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Random Forest</text>
+      <text x="16" y="24" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Multi-horizon risk estimates</text>
+
+      <circle cx="6" cy="46" r="3" fill="#d391c3"/>
+      <text x="16" y="50" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">What-If Shock Dials</text>
+      <text x="16" y="64" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Simulate recession &amp; inflation</text>
+
+      <circle cx="6" cy="86" r="3" fill="#d391c3"/>
+      <text x="16" y="90" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Model Validation</text>
+      <text x="16" y="104" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">Out-of-sample test splits</text>
+    </g>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <g transform="translate(816, 195)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#d391c3" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="20,-4 28,0 20,4" fill="#d391c3"/>
+  </g>
+
+  <!-- STEP 4: INTERACTIVE UI -->
+  <g transform="translate(856, 100)">
+    <rect width="184" height="210" rx="12" fill="url(#stepBg)" stroke="rgba(75, 181, 130, 0.3)" stroke-width="1.5"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="rgba(75, 181, 130, 0.15)"/>
+    <text x="30" y="35" font-family="-apple-system, sans-serif" font-size="13" font-weight="800" fill="#4bb582" text-anchor="middle">4</text>
+    <text x="54" y="34" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Dashboard</text>
+
+    <g transform="translate(16, 62)">
+      <circle cx="6" cy="6" r="3" fill="#4bb582"/>
+      <text x="16" y="10" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Beeswarm Scale</text>
+      <text x="16" y="24" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">40+ country nodes</text>
+
+      <circle cx="6" cy="46" r="3" fill="#4bb582"/>
+      <text x="16" y="50" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Radar Benchmark</text>
+      <text x="16" y="64" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">50th percentile median</text>
+
+      <circle cx="6" cy="86" r="3" fill="#4bb582"/>
+      <text x="16" y="90" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6ebe7">Fast &amp; Responsive</text>
+      <text x="16" y="104" font-family="-apple-system, sans-serif" font-size="10" font-weight="400" fill="#8f9a93">&lt;500ms load, 60 FPS</text>
+    </g>
+  </g>
+</svg>

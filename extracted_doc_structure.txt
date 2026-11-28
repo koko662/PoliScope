@@ -1,0 +1,639 @@
+[BodyText] POLISCOPE
+[BodyText] MACRO ECONOMIC RISK INTELLIGENCE AND PREDICTION
+[BodyText] BY
+[BodyText] ISHA THAPA MAGAR
+[BodyText] A FINAL YEAR PROJECT REPORT SUBMITTED IN PARTIAL FULFILMENT OF
+[BodyText] THE REQUIREMENTS FOR THE DEGREE OF
+[BodyText] BATCHELORS OF COMPUTER SCIENCE (HONS) IN DATA SCIENCE
+[BodyText] RAFFLES UNIVERSITY
+[BodyText] FACULTY OF AI & ROBOTICS
+[] DECEMBER 2024
+[] DECLARATION OF PROJECT
+[TableParagraph] Student’s Name
+[TableParagraph] :
+[TableParagraph] Isha Thapa Magar
+[TableParagraph] Student’s ID
+[TableParagraph] :
+[TableParagraph] Semester/Year
+[TableParagraph] :
+[TableParagraph] Date of Birth
+[TableParagraph] :
+[TableParagraph] Email
+[TableParagraph] :
+[TableParagraph] Project Title
+[TableParagraph] :
+[TableParagraph] POLISCOPE: MACRO ECONOMIC RISK INTELLIGENCE AND PREDICTION
+[] I declare that this project report is classified as:
+[TableParagraph] ☒
+[TableParagraph] OPEN ACCESS
+[TableParagraph] I agree that my report to be published as a hard copy or made available through online open access.
+[TableParagraph] ☐
+[TableParagraph] RESTRICTED
+[TableParagraph] Contains restricted information as specified by the organization/institution where research was done. (The library will block access for up to three (3) years)
+[TableParagraph] ☐
+[TableParagraph] CONFIDENTIAL
+[TableParagraph] Contains confidential information as specified in the Official Secret Act 1972)
+[] (If none of the options are selected, the first option will be chosen by default)
+[] I acknowledge the intellectual property in the project belongs to Raffles University and I agree to allow this to be placed in the library under the following terms :
+[ListParagraph] This is the property of Raffles University
+[ListParagraph] The Library of Raffles University has the right to make copies.
+[ListParagraph] The Library of Raffles University is allowed to make copies of this project for academic exchange.
+[TableParagraph] Signature of Student:
+[TableParagraph] Signature:
+[TableParagraph] Full Name
+[TableParagraph] Date:
+[TableParagraph] Approved by Supervisor(s)
+[TableParagraph] Signature of Supervisor I:
+[TableParagraph] Signature of Supervisor II
+[TableParagraph] Full Name of Supervisor I
+[TableParagraph] Full Name of Supervisor II
+[TableParagraph] Date:
+[TableParagraph] Date:
+[] NOTES: If the project report is CONFIDENTIAL or RESTRICTED, please attach with the letter from the organization with period and reasons for confidentiality or restriction
+[] This letter should be written by a supervisor and addressed to Raffles University Library. A copy of this
+[] letter should be attached to the project report.
+[BodyText] Date:
+[BodyText] Librarian
+[BodyText] G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia
+[BodyText] Sir/Madam,
+[] CLASSIFICATION OF PROJECT AS RESTRICTED/CONFIDENTIAL
+[BodyText] TITLE:
+[] STUDENT'S FULL NAME:
+[BodyText] Please be informed that the above-mentioned project report titled __ should be classified as RESTRICTED/CONFIDENTIAL for a period of three (3) years from the date of this letter. The reasons for this classification are
+[BodyText] (i)
+[BodyText] (ii)
+[BodyText] (iii)
+[BodyText] Thank you.
+[BodyText] Yours sincerely,
+[] SIGNATURE:
+[] NAME:
+[] ADDRESS OF SUPERVISOR:
+[BodyText] DECLARATION OF ORIGINALITY AND EXCLUSIVENESS
+[BodyText] I hereby affirm that the project is rooted in my original work except for quotations and citations which have been duly acknowledged. Furthermore, I declare that it has not been submitted to any other institution, either previously or concurrently.
+[TableParagraph] Signature
+[TableParagraph] :
+[TableParagraph] Student’s Name
+[TableParagraph] :
+[TableParagraph] Date
+[TableParagraph] :
+[] ACKNOWLEDGEMENT
+[] ABSTRACT
+[] TABLE OF CONTENTS
+[] TITLE             PAGE
+[TableParagraph] DECLARATION OF PROJECTi
+[TableParagraph] DECLARATION OF ORIGINALITY AND EXCLUSIVENESSi
+[TableParagraph] ACKNOWLEDGEMENTii
+[TableParagraph] ABSTRACTiii
+[TableParagraph] TABLE OF CONTENTSiv
+[TableParagraph] LIST OF TABLESv
+[TableParagraph] LIST OF FIGURESvi
+[TableParagraph] LIST OF ABBREVIATIONS & SYMBOLSvii
+[TableParagraph] LIST OF APPENDICESviii
+[TableParagraph] CHAPTER 1:     INTRODUCTION13
+[TableParagraph] Introduction13
+[TableParagraph] Background of the Study14
+[TableParagraph] Problem Statement14
+[TableParagraph] Project Aim and Objectives15
+[TableParagraph] Scope of the Project16
+[TableParagraph] Chapter Summary16
+[TableParagraph] CHAPTER 2:     LITERATURE REVIEW17
+[TableParagraph] 2.1              Introduction17
+[TableParagraph] 2.2              Overview of Political Stability and Geopolitical Risk17
+[TableParagraph] 2.3              Relationship between
+[TableParagraph] Macroeconomics Indicators and Political Stability19
+[TableParagraph] 2.4              Existing Political Stability Assessment Systems20
+[TableParagraph] 2.5              Machine Learning in Political Stability Prediction17
+[TableParagraph] 2.6              Comparison of Existing Approaches17
+[TableParagraph] 2.7              Research Gap19
+[TableParagraph] 2.8              Chapter Summary20
+[TableParagraph] CHAPTER 3     SYSTEM ANALYSIS AND DESIGN21
+[TableParagraph] 3.1              Introduction21
+[TableParagraph] 3.2              Development Methodology21
+[TableParagraph] 3.3              System Requirement Analysis28
+[TableParagraph] 3.4              System Architecture28
+[TableParagraph] 3.5              System Flowchart and Data Pipeline29
+[TableParagraph] 3.6              System Design Diagrams21
+[TableParagraph] 3.6.1       Use-Case Diagram23
+[TableParagraph] 3.6.2       Activity Diagram25
+[TableParagraph] 3.6.3       Data Flow Diagram27
+[TableParagraph] 3.6.4       Entity Relationship Diagram28
+[TableParagraph] 3.4              Database Design28
+[TableParagraph] 3.5              Tools and Technologies29
+[TableParagraph] 3.6              Chapter Summary21
+[TableParagraph] CHAPTER 4     IMPLEMENTATION AND TESTING30
+[TableParagraph] 4.1              Introduction30
+[TableParagraph] 4.2              Dataset Collection and Description30
+[TableParagraph] 4.3              Data Preprocessing and Integration48
+[TableParagraph] 4.4              Exploratory Data Analysis49
+[TableParagraph] 4.5              Feature Selection and Engineering50
+[TableParagraph] 4.6              Machine Learning Model Implementation30
+[TableParagraph] 4.6.1       Linear Regression23
+[TableParagraph] 4.6.2       Random Forest Regression25
+[TableParagraph] 4.6.3       Model Training and Testing27
+[TableParagraph] 4.7              System Implementation30
+[TableParagraph] 4.7.1       Django Backed23
+[TableParagraph] 4.7.2       Frontend and Visualization25
+[TableParagraph] 4.7.3       Machine Learning Integration27
+[TableParagraph] 4.8              User Interface Implementation48
+[TableParagraph] 4.8.1       Global Overview23
+[TableParagraph] 4.8.2       Country Explorer25
+[TableParagraph] 4.8.3       Trends and Analysis27
+[TableParagraph] 4.8.4       Prediction Engine23
+[TableParagraph] 4.8.5       Country Comparison25
+[TableParagraph] 4.8.6       Model Evaluation27
+[TableParagraph] 4.8.7       Data Pipeline27
+[TableParagraph] 4.9              System Testing49
+[TableParagraph] 4.10            Machine Learning Model Evaluation50
+[TableParagraph] 4.11            Results and Discussion50
+[TableParagraph] 4.12            Chapter Summary50
+[TableParagraph] CHAPTER 5      CONCLUSION AND FUTURE WORK51
+[TableParagraph] 5.1              Introduction51
+[TableParagraph] 5.2              Project Achievement51
+[TableParagraph] 5.3              Achievement of Project Objectives52
+[TableParagraph] 5.4              Project Limitations52
+[TableParagraph] 5.5              Future Improvements52
+[TableParagraph] 5.6              Conclusion52
+[TableParagraph] REFERENCES19
+[] LIST OF TABLES
+[TableParagraph] TABLE NO.
+[TableParagraph] TITLE
+[TableParagraph] PAGE
+[TableParagraph] Table 1.1
+[TableParagraph] The role of statistical quality engineering tools and methodologies
+[TableParagraph] 4
+[TableParagraph] Table 1.2
+[TableParagraph] Basic ANN models used for control chart pattern recognition
+[TableParagraph] 4
+[TableParagraph] Table 2.1
+[TableParagraph] Regression analysis for the results of preliminary feature screening
+[TableParagraph] 7
+[TableParagraph] Table 2.2
+[TableParagraph] Estimated effects of regression coefficients for the recogniser’s performance (reduced model)
+[TableParagraph] 7
+[TableParagraph] Table 5.1
+[TableParagraph] Example repeated header table
+[TableParagraph] 17
+[] LIST OF FIGURES
+[TableParagraph] FIGURE NO.
+[TableParagraph] TITLE
+[TableParagraph] PAGE
+[TableParagraph] Figure 1.1
+[TableParagraph] Trends leading to the problem using MZJ formatting method
+[TableParagraph] 3
+[TableParagraph] Figure 1.2
+[TableParagraph] Design and development phases of the proposed scheme (Muhammad, 2018)
+[TableParagraph] 3
+[TableParagraph] Figure 2.1
+[TableParagraph] Continuous variability reduction using SPC chart (Revelle and Harring On, 1992)
+[TableParagraph] 7
+[TableParagraph] Figure 2.2
+[TableParagraph] Typical fully developed patterns on Shewchart control chart (Cheng, 1989)
+[TableParagraph] 7
+[TableParagraph] Figure 3.1
+[TableParagraph] Example of formatting method
+[TableParagraph] 12
+[TableParagraph] Figure 4.1
+[TableParagraph] This is MZJ original idea
+[TableParagraph] 13
+[TableParagraph] Figure 4.2
+[TableParagraph] The method for big performance formatting
+[TableParagraph] 14
+[] LIST OF ABBREVIATIONS & SYMBOLS
+[TableParagraph] AI
+[TableParagraph] -
+[TableParagraph] Artificial Intelligence
+[TableParagraph] RU
+[TableParagraph] -
+[TableParagraph] Raffles University
+[] CHAPTER 1 INTRODUCTION
+[NormalWeb] Introduction
+[NormalWeb] Political stability plays a crucial role in the development and well-being of a nation. It influences economic growth, investment levels, public confidence in government and by extension, the government's ability to provide a secure and predictable environment for its citizens. Additionally, political stability is linked to social unrest, reduced investment, and disruptions in development processes. Consequently, understanding political stability and the factors that affect it is essential for researchers, policymakers, and individuals interested in national and international affairs.
+[NormalWeb] Political stability is a multidimensional concept influenced by a variety of political, economic, social, and institutional conditions. Macroeconomic indicators such as inflation, unemployment, and GDP per capita provide measurable insights into a country's economic performance. While changes in these indicators may correlate with fluctuations in political stability, the strength and direction of these relationships can vary significantly across countries and over time. Analyzing these relationships can enhance our understanding of how economic conditions interact with political stability.
+[NormalWeb] The increasing availability of global datasets positions data science as a powerful tool for analyzing complex relationships and patterns within historical data. International organizations, such as the World Bank, offer datasets that measure political stability and provide economic development indicators. These resources enable statistical analysis, data visualization, and machine learning applications, allowing researchers to study trends over time, compare countries, and estimate political stability based on selected macroeconomic indicators.
+[NormalWeb] However, a comprehensive analysis of political stability using multiple economic indicators requires systematic data collection, integration, preprocessing, and interpretation. While historical datasets illuminate past conditions, analytical techniques are necessary to uncover relationships among variables and assess their predictive value for future behavior. Methods such as Random Forest Regression and Linear Regression can be applied to historical observations to identify statistical patterns and generate numerical estimates of political stability.
+[NormalWeb] To address these analytical needs, this project introduces PoliScope, a web-based political stability analysis and prediction system that leverages data science and machine learning techniques. PoliScope integrates historical political stability measurements with selected macroeconomic indicators within an interactive environment. It offers functionalities for trend analysis, cross-country comparisons, statistical visualization, machine learning predictions, and scenario-based analysis, enabling users to explore political and economic patterns in a centralized analytical framework.
+[NormalWeb] This paper examines the relationships between selected macroeconomic indicators and political stability, as well as the application of machine learning models to estimate political stability based on historical data. A comparison of Random Forest Regression and Linear Regression will be conducted to evaluate their predictive capabilities, revealing which modeling approach is more effective for estimating political stability from historical data. Additionally, interactive dashboards will facilitate the visual interpretation of analytical results, including historical trends and economic relationships.
+[NormalWeb] In summary, PoliScope exemplifies how data science techniques can be applied to research on political stability, encompassing historical data analysis, statistical modeling, predictive analysis, and interactive visualization. While the system does not aim to predict specific political events or make definitive forecasts about future political conditions, it seeks to identify historical relationships and evaluate the utility of machine learning in estimating political stability. Ultimately, this study enhances the accessibility, systematic nature, and data-driven approach to political stability analysis.
+[] Background of the Study
+[] International governance and economic datasets have provided new avenues for studying political stability through data-driven methods. Political stability is affected by economic, social and institutional factors so it’s important to see how these relate to each other across countries and over time.
+[] The World Bank provides data through Worldwide Governance Indicators (WGI) and World Development Indicators (WDI). These datasets measure political stability as well as macroeconomic indicators such as inflation, unemployment and GDP per capita. When combined these indicators allow researchers to study historical patterns and statistical relationships between economic conditions and political stability.
+[] Data science and machine learning have further enhanced the ability to analyze complex datasets. Linear Regression and Random Forest Regression can be used to find predictive relationships and estimate political stability based on historical economic indicators; interactive data visualization makes analytical findings easier to interpret (historical trends, country comparisons and graphical representation).
+[] Based on these approaches, PoliScope is developed as a web-based analytical system that combines historical data with statistical analysis, machine learning and interactive visualization. It is intended to help investigate macroeconomic relationships with political stability but also to provide an easy way for users to explore patterns in history, compare countries and examine model estimates.
+[] Problem Statement
+[] Political stability is a multi-dimensional concept involving economic, political, social and institutional conditions. How political stability relates to macroeconomic factors needs systematic investigation (especially when differences across countries and time periods are taken into account). Inflation, unemployment and GDP per capita can measure economic conditions but whether they are individually or jointly useful in estimating political stability is empirical question addressed here (and beyond what extent macro indicators can be used for this purpose?). That is why we need to know which patterns are visible in historical data and how well selected macroeconomic indicators explain variation in political stability scores.
+[] The World Bank provides historical governance and economic indicators through the Worldwide Governance Indicators (WGI) and World Development Indicators (WDI). These datasets give us a basis for quantitative analysis but when we look at them together (country matching, data preprocessing and variable selection) they don’t necessarily work well. Political stability estimates are based on perceptions of governance-related conditions and contain measurement uncertainty so careful preparation and interpretation is needed when looking for relationships across countries and over time.
+[] Another research question is whether different predictive modelling methods are appropriate for the problem. Linear Regression allows us to look at linear relationships between economic indicators and political stability; Random Forest Regression can model more complex and potentially nonlinear relationships but how well either method produces estimates cannot be determined based on theoretical characteristics alone, historical observations and performance metrics must be used to see if the approach is predictive useful in the chosen dataset.
+[] Beyond model building the study also asks how historical patterns, statistical relationships and prediction results can be presented in a coherent and understandable way. Country level analysis comparisons visualisations and model evaluation are all part of a web-based system so that we can see the results but also how changes in selected economic inputs affect model generated estimates (note these scenarios do not establish causal relationships or guarantee future political outcomes).
+[] Therefore, the central problem of this project is how selected macroeconomic indicators can be systematically analysed and evaluated for estimating political stability and how those insights are presented to the public through an accessible integrated platform. To address this problem, PoliScope brings historical World Bank data, statistical analysis (Linear Regression and Random Forest Regression), web-based environment together. The project evaluates predictive power; looks for relationships over time; helps interpret political stability estimates through interactive visualization.
+[] Project Aim and Objectives
+[] The goal of the project is to build PoliScope, web-based political stability analysis and prediction system that combines historical measures of political stability with selected macroeconomic indicators; study relationships between economic conditions and political stability; assess machine learning techniques for estimating political stability scores and present analytical results as interactive data visualisations.
+[] The objectives of this project are:
+[] 1. To collect, integrate and preprocess historical political stability data from the World Bank’s Worldwide Governance Indicators (WGI) and some macroeconomic indicators from the World Development Indicators (WDI) to build a structured dataset for analysis and predictive modelling.
+[] 2. To analyse historical trends and relationships between selected macroeconomic indicators and political stability using exploratory data analysis, statistical methods and comparative visualisations across countries and time periods.
+[] 3. To build and evaluate predictive models (Linear Regression and Random Forest Regression) to estimate political stability scores and measure their performance (MAE, RMSE and R²).
+[] 4. To design, build and test an interactive web-based dashboard that combines historical analysis, country comparisons, predictive modelling, scenario-based analysis and model evaluation to interpret political stability data.
+[] Scope of the Project
+[] The scope of this project is PoliScope, a web-based political stability analysis and prediction system based on historical governance and macroeconomic data. We study statistical relationships between selected economic indicators and political stability, develop regression-based models for predicting political stability and present results in an interactive dashboard. Data coverage, indicators, analytical techniques, system functionality, scenario analysis are defined in terms of scope. Limitations of the project are also specified.
+[] 1. Data Collection and Coverage
+[] The project uses historical data from the World Bank’s Worldwide Governance Indicators (WGI) and World Development Indicators (WDI). The dataset provided is for 41 countries and historical observations are mainly from 2000 to 2023. Only countries, years and observations available in processed dataset are used for analysis; this allows historical trend analysis and cross-country comparisons to be defined.
+[] 2. Macroeconomic Indicators
+[] Inflation, unemployment and GDP per capita are the selected macroeconomic indicators in this study. These variables are then related to World Bank's Political Stability and Absence of Violence/Terrorism estimate (target variable) for predictive modelling. Other economic indicators may be present in the dataset but the main analytical interest of this paper is on the selected variables used in the implemented models.
+[] 3. Data Analysis and Machine Learning
+[] The project involves data integration, preprocessing, exploratory data analysis, correlation analysis and regression-based predictive modelling. Linear Regression and Random Forest Regression are used to estimate political stability scores from historical observations respectively. MAE (Mean Absolute Error), RMSE (Root Mean Squared Error) and R² (coefficient of determination) are used for evaluating their predictive performance. The goal is to analyse statistical relationships and model performance in the selected dataset.
+[] 4. System Development and Visualisation
+[] PoliScope is implemented as a web analytical dashboard (Django backend and web technologies for the user interface). It offers global view of political stability, country exploration, historical trend analysis, statistics visualisation, cross-country comparison, prediction engine, model evaluation and data pipeline functionality. All these components allow users to access and interpret project analytical outputs from one place.
+[] 5. Scenario-Based Analysis
+[] Scenario based analysis is available in the system: select macroeconomic inputs can be changed and changes in model-generated political stability estimates shown. Scenarios are meant for exploratory purposes only, they show how trained models would change given hypothetical economic conditions (they do not represent future changes or establish causal links between economic indicators and political stability).
+[] 6. Project Boundaries and Limitations
+[] The project uses only the selected countries, historical observations, macroeconomic variables available for this purpose and regression techniques implemented in the system. It does not predict specific political events (elections, protests, armed conflicts or changes of government), nor does it account for every political, social or institutional factor that may affect stability. Hence the estimates generated should be understood as statistical predictions based on the data available but not forecasts or assessments of future political conditions.
+[] Chapter Summary
+[w7sjnrxzl6krnffuzhqe] This chapter introduced PoliScope, a web-based political stability analysis and prediction system that uses data science and machine learning techniques to study the relationships between macroeconomic indicators and political stability. It set the background of the study by explaining why political stability is important (as well as economic conditions), how political stability is linked to economics and how data driven approaches can be used to analyse history.
+[w7sjnrxzl6krnffuzhqe] The chapter also included the problem statement: to find out whether selected macroeconomic indicators are predictive useful or not and how historical data, statistical analysis and predictive modelling can be integrated into an accessible analytical system. The aim and objectives of the project were defined (data preparation, exploratory analysis, machine learning model development and interactive dashboard implementation). Scope was defined (datasets selected, economic indicators used, analytical techniques applied, system functionalities and study limitations).
+[w7sjnrxzl6krnffuzhqe] Overall, this chapter gave the foundation and direction for PoliScope project. In the following chapter we review literature on political stability, macroeconomic indicators, existing analytical methods and machine learning techniques to lay theoretical ground for the development of proposed system.
+[] CHAPTER 2 LITERATURE REVIEW
+[TableParagraph] 2.1              Introduction17
+[TableParagraph] 2.2              Overview of Political Stability and Geopolitical Risk17
+[TableParagraph] 2.3              Relationship between
+[TableParagraph] Macroeconomics Indicators and Political Stability19
+[TableParagraph] 2.4              Existing Political Stability Assessment Systems20
+[TableParagraph] 2.5              Machine Learning in Political Stability Prediction17
+[TableParagraph] 2.6              Comparison of Existing Approaches17
+[TableParagraph] 2.7              Research Gap19
+[TableParagraph] 2.8              Chapter Summary20
+[] CHAPTER 3 SYSTEM ANALYSIS AND DESIGN
+[NormalWeb] 3.1 Introduction
+[] In this chapter we present the system analysis and design of PoliScope, a web platform used to analyse historical political stability (statistical analysis and machine learning) as well as selected macroeconomic indicators. Following on from the research objectives defined in Chapter 1, this chapter covers technical requirements, development methodology and architectural design which are the basis of the system.
+[] PoliScope links data from the World Bank’s Worldwide Governance Indicators (WGI) and World Development Indicators (WDI) to enable historical analysis, cross-country comparisons and political stability estimation. It is based on a workflow for data collection, preprocessing, integration, statistical analysis, predictive modelling and interactive visualisation so that historical governance and economic data can be converted into analytical outputs which can then be explored on a centralised web interface.
+[] The system is web-based (Django) with components for data management, analysis, machine learning and user interaction. It has several modules: Global Overview, Country Explorer, Trends and Analysis, Prediction Engine, Country Comparison, Model Evaluation and Data Pipeline. These modules all work together to display and interpret historical trends, statistical relationships, model estimates and country level information.
+[] In this chapter we further describe the development methodology, functional and non-functional requirements, overall system architecture and workflow of PoliScope. System modelling diagrams, database design as well as tools and technologies used in development are also given to show how components are organised and interact with each other. These design issues provide the technical basis for implementation, testing and evaluation described in Chapter 4.
+[NormalWeb] 3.2 Development Methodology
+[] We developed PoliScope using Rapid Prototyping Model (SDLC), an iterative process where functional prototypes are developed, evaluated and improved iteratively. This model was chosen because PoliScope contains several interconnected components (data preprocessing, statistical analysis, machine learning, backend development and interactive data visualisation). An iterative development methodology allows us to develop these components step by step, test their functionality and introduce improvements as needed.
+[] Rapid Prototyping is well suited to PoliScope because the analytical and interactive components of the system must work together in order for political stability analysis and prediction to be possible. Historical datasets need to be prepared, predictive models need to be implemented, a web interface needs to be designed and integrated with these elements into an application. At each stage of development,t we can evaluate the system (iteratively) by seeing how it works (functionality), what output it produces (analytical outputs) and how it looks to us (user interface).
+[] The development methodology is divided into four main phases: requirements analysis, system design, prototype development and evaluation and finalisation.
+[] Phase 1: Requirements Analysis
+[] In the first phase we define the purpose, objectives and requirements of PoliScope. The system is used to analyse historical political stability and relationships between that and some macroeconomic indicators. The World Bank Worldwide Governance Indicators (WGI) and World Development Indicators (WDI) are the main data sources.
+[] In this phase the required functionalities are defined (historical trend analysis, country level exploration, cross country comparisons, statistical visualisation, political stability prediction, scenario-based analysis and model evaluation). Requirements take into account consistency of data processing, interpretability of analytical outputs and accessibility of web interface. These considerations set the base for the design and development phases.
+[] Phase 2: System Design
+[] The second phase is to design the overall structure and technical components of PoliScope (system architecture, data processing workflow, database organisation, machine learning integration etc.) and user interface.
+[] The design defines how historical political stability and macroeconomic datasets are integrated and prepared for analysis; how Django backend works with analytical and predictive components; how the information is presented through dashboard. System diagrams, workflow representations show relationships between components and data flow in system.
+[] This phase provides the design skeleton that will be implemented but modifications can be made during prototype development.
+[] Phase 3: Prototype Development
+[] The third phase is development and integration of the core PoliScope components into a working prototype. Historical data is cleaned, preprocessed and integrated so that it can be structured for statistical analysis and machine learning (see section 2).
+[] Exploratory data analysis and statistical methods are used to study historical trends and relationships between selected macroeconomic indicators and political stability. Linear Regression and Random Forest Regression models are used to estimate political stability based on historical observations.
+[] The web application is written in Django and connects the data processing and machine learning modules to the user interface. The dashboard has modules for global political stability exploration, country level analysis, historical trends, cross country comparisons, predictive modelling and model evaluation.
+[] As the prototype evolves, we can examine individual components and refine them so that the analytical functions match how they are presented in the system.
+[] Phase 4: Evaluation and Finalisation
+[] The fourth phase is evaluation of the developed prototype, refining its components and integration into the completed PoliScope system (web application functionality as well as predictive performance of machine learning models).
+[] Functional testing checks whether the system does what is supposed to do (data exploration, country comparisons, prediction generation and presentation of analytical results). The predictive models are tested for MAE (Mean Absolute Error), RMSE (Root Mean Squared Error) and R² (coefficient of determination): these metrics give quantitative basis to compare predicted political stability scores with observed values.
+[] Where testing shows there are parts that need work the relevant components are re-looked at and improved before finalisation. The system combines historical data analysis, predictive modelling and interactive visualisation into a single web-based platform.
+[] Overall, the Rapid Prototyping Model is a structured yet flexible way to develop PoliScope: by organizing development into four phases linked together it allows for progressive data science and web technologies integration but also evaluation and refinement opportunities. This approach sets up the foundation for system architecture, requirements analysis and technical design (discussed in following sections).
+[NormalWeb] 3.3 System Requirement Analysis
+[w7sjnrxzl6krnffuzhqe] System requirements analysis defines the functional capabilities, operational characteristics and technical resources of a software system. For PoliScope we define requirements according to functionality of the web application built (data processing workflow), machine learning components; documentation of system design basis is provided and evaluation whether the completed application achieves its goals or not.
+[w7sjnrxzl6krnffuzhqe] PoliScope combines historical political stability measurements with macroeconomic indicators in a web-based analytical platform. Requirements are divided into functional requirements, non-functional requirements and technical requirements.
+[w7sjnrxzl6krnffuzhqe] Functional Requirements
+[NormalWeb] Functional requirements specify the operations supported by PoliScope. Seven main dashboard modules are included as well as data processing and machine learning services that allow users to analyse historical information, compare countries and generate political stability estimates.
+[NormalWeb] Table 3.1: Functional Requirements of PoliScope
+[NormalWeb] ID
+[NormalWeb] Functional Requirements
+[NormalWeb] Description
+[NormalWeb] FR01
+[NormalWeb] Global Overview
+[NormalWeb] Display political stability scores across selected countries using a visual stability spectrum, regional summaries, and stability classifications.
+[NormalWeb] FR02
+[NormalWeb] Country Explorer
+[NormalWeb] Allow users to select individual countries and examine historical political stability, macroeconomic indicators, and annotated historical events.
+[NormalWeb] FR03
+[NormalWeb] Trends and Analysis
+[NormalWeb] Present historical trends, correlation analysis, and regression-based statistical visualisations to examine relationships between indicators.
+[NormalWeb] FR04
+[NormalWeb] Prediction Engine
+[NormalWeb] Generate political stability estimates using Linear Regression and Random Forest Regression.
+[NormalWeb] FR05
+[NormalWeb] Scenario-Based Analysis
+[NormalWeb] Allow users to adjust selected macroeconomic inputs and examine changes in model-generated stability estimates.
+[NormalWeb] FR06
+[NormalWeb] Country Comparison
+[NormalWeb] Support the comparison of up to four countries through historical trend visualisations and comparative indicator charts.
+[NormalWeb] FR07
+[NormalWeb] Model Evaluation
+[NormalWeb] Present predictive performance metrics, including MAE, RMSE, and R², for evaluating the regression models.
+[NormalWeb] FR08
+[NormalWeb] Data Pipeline
+[NormalWeb] Support CSV uploads, data preprocessing, integration, database synchronisation, model training, and evaluation through a structured processing workflow.
+[NormalWeb] FR09
+[NormalWeb] Data Management
+[NormalWeb] Support the storage and retrieval of historical country-level observations through the application's database and backend services.
+[NormalWeb] FR10
+[NormalWeb] Dashboard Navigation
+[NormalWeb] Provide navigation between analytical modules, country search functionality, and interface appearance settings.
+[NormalWeb] These requirements are the main functions documented for PoliScope application developed. Combined they allow users to look at historical political stability, selected economic relationships between countries, compare countries and model estimates. Functional requirements also serve as a reference when preparing use case diagram and functional test cases of system.
+[w7sjnrxzl6krnffuzhqe] Non-Functional Requirements
+[w7sjnrxzl6krnffuzhqe] Non-functional requirements describe the expected operational characteristics of PoliScope (usability, consistency, maintainability and accessibility). They are not what the system does but how its functions should work in the intended environment. Functional requirements specify what the system does; non-functional requirements specify how it should work in the intended environment.
+[w7sjnrxzl6krnffuzhqe] Table 3.2: Non-Functional Requirements of PoliScope
+[w7sjnrxzl6krnffuzhqe] ID
+[w7sjnrxzl6krnffuzhqe] Non-Functional Requirement
+[w7sjnrxzl6krnffuzhqe] Description
+[w7sjnrxzl6krnffuzhqe] NFR01
+[w7sjnrxzl6krnffuzhqe] Usability
+[w7sjnrxzl6krnffuzhqe] The system should provide clear navigation, readable visualisations, and understandable presentation of historical data and prediction results.
+[w7sjnrxzl6krnffuzhqe] NFR02
+[w7sjnrxzl6krnffuzhqe] Responsiveness
+[w7sjnrxzl6krnffuzhqe] The dashboard should adapt its layout and visual components to supported screen sizes.
+[w7sjnrxzl6krnffuzhqe] NFR03
+[w7sjnrxzl6krnffuzhqe] Performance
+[] The system should process supported analytical requests and display results without unnecessary delays under normal operating conditions.
+[w7sjnrxzl6krnffuzhqe] NFR04
+[w7sjnrxzl6krnffuzhqe] Reliability
+[w7sjnrxzl6krnffuzhqe] The application should handle supported operations consistently and respond appropriately to incomplete or invalid input data.
+[w7sjnrxzl6krnffuzhqe] NFR05
+[w7sjnrxzl6krnffuzhqe] Data Consistency
+[w7sjnrxzl6krnffuzhqe] The information displayed across dashboard modules should correspond to the underlying processed and stored data.
+[w7sjnrxzl6krnffuzhqe] NFR06
+[w7sjnrxzl6krnffuzhqe] Maintainability
+[] The system should maintain a modular structure that separates data processing, machine learning, backend operations, and frontend components.
+[w7sjnrxzl6krnffuzhqe] NFR07
+[w7sjnrxzl6krnffuzhqe] Interpretability
+[w7sjnrxzl6krnffuzhqe] Prediction results and statistical visualisations should include sufficient labels and contextual information for users to interpret them appropriately.
+[w7sjnrxzl6krnffuzhqe] NFR08
+[w7sjnrxzl6krnffuzhqe] Accessibility
+[] The application should support interface features such as keyboard navigation and adjustable appearance settings.
+[w7sjnrxzl6krnffuzhqe] These non-functional requirements describe the operational and design aspects of the existing application. They provide criteria for assessing the usability and quality of PoliScope but they have to be tested not assumed from system design alone.
+[w7sjnrxzl6krnffuzhqe] Technical Requirements
+[w7sjnrxzl6krnffuzhqe] The technical requirements specify the software frameworks, programming languages, libraries and supporting technologies used to develop and run PoliScope. The application uses Python for analytical processing; a Django web framework; interactive frontend technologies; etc.
+[w7sjnrxzl6krnffuzhqe] Table 3.3: Technical Requirements of PoliScope
+[w7sjnrxzl6krnffuzhqe] Component
+[w7sjnrxzl6krnffuzhqe] Technology
+[w7sjnrxzl6krnffuzhqe] Purpose
+[w7sjnrxzl6krnffuzhqe] Programming Language
+[] Python
+[w7sjnrxzl6krnffuzhqe] Backend operations, data pre-processing, statistical analysis, and machine learning
+[w7sjnrxzl6krnffuzhqe] Web Framework
+[w7sjnrxzl6krnffuzhqe] Django
+[w7sjnrxzl6krnffuzhqe] Application structure, request handling, and integration of system services
+[w7sjnrxzl6krnffuzhqe] Data Processing
+[w7sjnrxzl6krnffuzhqe] Pandas and NumPy
+[w7sjnrxzl6krnffuzhqe] Dataset preparation, manipulation, and numerical computation
+[w7sjnrxzl6krnffuzhqe] Machine Learning
+[w7sjnrxzl6krnffuzhqe] Scikit-learn
+[w7sjnrxzl6krnffuzhqe] Implementation and evaluation of regression models
+[w7sjnrxzl6krnffuzhqe] Database
+[w7sjnrxzl6krnffuzhqe] SQLite
+[w7sjnrxzl6krnffuzhqe] Storage and retrieval of country-level historical observations
+[w7sjnrxzl6krnffuzhqe] Frontend
+[w7sjnrxzl6krnffuzhqe] HTML, CSS and JavaScript
+[w7sjnrxzl6krnffuzhqe] User interface development and interactive dashboard functionality
+[w7sjnrxzl6krnffuzhqe] Data Visualisation
+[w7sjnrxzl6krnffuzhqe] Chart.js
+[w7sjnrxzl6krnffuzhqe] Rendering statistical charts, historical trends, and comparative visualisations
+[w7sjnrxzl6krnffuzhqe] Data Sources
+[w7sjnrxzl6krnffuzhqe] World Bank WGI and WDI
+[w7sjnrxzl6krnffuzhqe] Historical political stability and macroeconomic data
+[w7sjnrxzl6krnffuzhqe] Version Control
+[w7sjnrxzl6krnffuzhqe] Git and GitHub
+[w7sjnrxzl6krnffuzhqe] Source code management
+[w7sjnrxzl6krnffuzhqe] Deployment
+[w7sjnrxzl6krnffuzhqe] Render, Gunicorn, and WhiteNoise
+[w7sjnrxzl6krnffuzhqe] Web application hosting, application serving, and static-file management
+[w7sjnrxzl6krnffuzhqe] The technologies used in PoliScope allow data management, predictive modelling and web visualisation to be integrated. Django is the application framework through which frontend requests are sent to backend services; Python and its analytical libraries process datasets and develop models; SQLite stores information used by the application; JavaScript and Chart.js let users interact with analytical results through dashboard.
+[w7sjnrxzl6krnffuzhqe] In general, the system requirements analysis defines what PoliScope can do, how it will work and how technical it is. The requirements corresponding to the developed application are documented in this section so that references for the system architecture, modelling diagrams and database design given in the following sections can be made (and functional testing of the completed system in Chapter 4 supported) from this document as well.
+[NormalWeb] 3.4 System Architecture
+[] PoliScope is built on web-based architecture that combines data management, statistical analysis and machine learning with interactive visualisation in one application. The architecture is meant to process historical political stability and macroeconomic data as well as provide analytical results to users through a web dashboard. It consists of five main components: frontend interface (UI), Django backend, database, analytical and machine learning services and data processing pipeline.
+[] These components are connected by a workflow (Figure 3.2) in which user requests go through the backend, relevant data is retrieved or processed and information is presented to the frontend. This separation of responsibilities helps to organise and maintain the analytical and application functions of the system.
+[] 1. Frontend Layer (User Interface)
+[] The frontend layer is the interface through which PoliScope users interact. It is written in HTML, CSS and JavaScript with Chart.js used for interactive charts and visualisations. Several analytical modules are available on the interface (Global Overview, Country Explorer, Trends and Analysis, Prediction Engine, Country Comparison, Model Evaluation and Data Pipeline).
+[] In these modules users can look at historical political stability scores, macroeconomic indicators and compare countries as well as model based estimates. Frontend lets user select some economic variables for scenario analysis and see the prediction results. User interaction is passed to Django backend which processes the requests and returns required information.
+[] 2. Backend Layer (Django Framework)
+[] The backend layer is written in Django (a Python web development framework) and manages the interaction between the frontend interface, database and analytical services. It’s the central point where user requests are handled, data is retrieved together and dashboard connects to system statistical and machine learning functions.
+[] The backend uses URL routing, views and API endpoints to handle requests from different dashboard modules. When the user selects a country for example, the backend gets historical observations for that country and returns information needed to visualise it (e.g. time series data). Similarly when a prediction is requested, backend communicates with machine learning services to get estimated political stability score and returns result to frontend.
+[] This structure allows the application interface and analytical functions to be separate but related components.
+[] 3. Database Layer
+[] PoliScope uses SQLite as its database management system to store and organize the information needed by the application. The database stores country-level information, historical political stability measurements and selected macroeconomic indicators (obtained from processed datasets) at different levels of aggregation.
+[] The database is the central source of information for the analytical dashboard: when users ask for historical trends, country profiles or comparisons the backend gets the records from there and passes them to the visualisation components.
+[] The database coupled with Django also allows for the processing of data and synchronisation of processed data through the system’s data pipeline. This way stored observations match information displayed in the dashboard modules.
+[] 4. Analytical and Machine Learning Layer
+[] The analytical and machine learning layer processes numerical data, studies statistical relationships, produces political stability estimates and evaluates model performance. Python and analytical libraries (Pandas, NumPy, Scikit-learn) are used for this component.
+[] Statistical analysis functions allow us to analyze historical trends and relationships between selected macroeconomic indicators and political stability. Linear Regression and Random Forest Regression are used in the system to estimate political stability scores from historical observations.
+[] When a user requests a prediction the relevant economic inputs are passed from Django backend to prediction service. The selected regression model returns an estimated political stability score which is returned back to backend and presented through UI.
+[] The system also has model evaluation functions that use MAE (Mean Absolute Error), RMSE (Root Mean Squared Error) and R² (coefficient of determination) to measure predictive performance. These results are made available through the Model Evaluation module so users can see how well implemented regression approaches perform.
+[] 5. Data Processing Pipeline
+[] The data processing pipeline prepares and integrates historical political stability and macroeconomic datasets. PoliScope draws on World Bank’s Worldwide Governance Indicators (WGI) and World Development Indicators (WDI) for the primary data it needs to perform analysis and prediction.
+[] The pipeline can ingest datasets, identify relevant variables, clean data, handle missing values and join observations by country and year. The processed information is then used for statistical analysis (e.g., cross-validation), database synchronization (e.g., ETL) or machine learning model development (e.g., ML).
+[] The Data Pipeline module also has functionality for uploading supported CSV files and starting data processing operations. It allows the system to use compatible datasets in its analysis pipeline and update the information used by its dashboard and predictive components.
+[] 6. Integration and Data Communication
+[] PoliScope’s architectural components communicate via request-and-response. Users interact with the frontend interface which communicates with Django through application routes and API endpoints. Depending on the requested operation the backend either reads information from SQLite database or interacts with analytical and machine learning services.
+[] For example, for a country exploration request we retrieve historical observations and return them so they can be graphed. For a prediction request we feed some selected economic inputs through the trained regression model and return the estimated political stability score. Data pipeline operations have their own processing workflow (data preparation, database synchronisation and model training).
+[] Overall, the system architecture provides a structured foundation for historical data analysis, predictive modelling and interactive visualisation. By separating frontend from backend, database from analytical services and data pipeline from analytical services PoliScope can coordinate its analytical functions in one web-based environment. The following section describes system workflow and data flow in more detail.
+[NormalWeb] 3.5 System Flowchart and Data Pipeline
+[w7sjnrxzl6krnffuzhqe] The system flowchart and data pipeline show how PoliScope processes user requests and translates historical political and economic data into analytical results. (Figure 3.3) The system has two workflows: user interaction and data processing. These workflows allow data management, statistical analysis, machine learning and interactive visualisation to be integrated in the web application.
+[w7sjnrxzl6krnffuzhqe] System Flowchart
+[w7sjnrxzl6krnffuzhqe] The system workflow begins when a user goes to PoliScope dashboard and selects country exploration, historical analysis, country comparison or political stability prediction. The request is sent to Django backend which either pulls data from database (if possible) or invokes analytical services.
+[w7sjnrxzl6krnffuzhqe] Depending on the function selected, the system processes historical observations; analyses them statistically or makes machine learning predictions. Results are returned to frontend and presented in interactive charts, tables and numerical summaries. This workflow lets users access analytical functions of the system from a centralized interface.
+[TableParagraph] Data Collection
+[TableParagraph] Historical political stability and macroeconomic information is collected from the World Bank. Political stability measurements are obtained from Worldwide Governance Indicators (WGI) and economic indicators from World Development Indicators (WDI).
+[TableParagraph] This information forms the basis for exploring relations between political stability and economic conditions in selected countries and years. PoliScope can ingest compatible datasets (CSV files with historical observations and selected economic indicators).
+[TableParagraph] Data Cleaning and Preprocessing
+[TableParagraph] After data collection the datasets are cleaned and preprocessed to make them more suitable for analysis (identify relevant variables, missing observations, check data formats etc.) and records are prepared for integration.
+[TableParagraph] The processing pipeline allows missing values to be interpolated (e.g. when there is no data), extreme macroeconomic observations to be treated and so on. This produces a more consistent dataset for statistical analysis and predictive modelling. The treatment applied depends on the data available and the processing functions used by the system.
+[TableParagraph] Dataset Integration
+[TableParagraph] After preprocessing political stability and macroeconomic observations are merged into a structured dataset. Country identifiers and observation years are used to link governance measurements with economic indicators.
+[TableParagraph] This gives you a unified dataset with the variables needed for historical trend analysis, country comparisons, statistical testing and machine learning. Consistent integration is important because observations from different countries and years need to be matched correctly before relationships between variables can be tested.
+[TableParagraph] 5. Exploratory Data Analysis
+[TableParagraph] EDA is used to look at the characteristics of the processed dataset and patterns in historical observations (changes in political stability over time; economic indicators across countries; statistical relationships between selected variables).
+[TableParagraph] Descriptive statistics, correlation analysis and graphical visualisations are used to interpret the data. Results give an overview of historical patterns and help to understand relationships in the dataset.
+[TableParagraph] 6. Feature Engineering
+[TableParagraph] Feature engineering prepares the variables that are used by machine learning models. Macroeconomic indicators are selected and organised into a format suitable for regression-based prediction.
+[TableParagraph] This step guarantees that the input variables are represented consistently and can be processed by the selected algorithms. The prepared features are then used for model training and political stability estimates generation.
+[TableParagraph] 7. Database Synchronisation
+[TableParagraph] The processed dataset is synced with the application’s database for data retrieval and analysis. At this stage we make available country level observations prepared in step 2 to Django backend and dashboard modules.
+[TableParagraph] Database synchronisation links the data preparation stage to the web application in use. It allows the system to fetch historical observations for country exploration, comparison and visualisation.
+[TableParagraph] 8. Machine Learning Model Training
+[TableParagraph] After data preparation, processed observations are used to build predictive models. PoliScope uses Linear Regression and Random Forest Regression to estimate political stability scores based on selected macroeconomic indicators.
+[TableParagraph] Linear Regression models linear relationships between input variables and target variable; Random Forest Regression combines multiple decision trees to represent possibly nonlinear relationships. The models learn statistical patterns from historical observations and use these patterns to generate numerical estimates of political stability.
+[TableParagraph] 9. Model Evaluation
+[TableParagraph] The predictive models are evaluated by comparing generated estimates to observed political stability scores in the evaluation dataset. PoliScope measures MAE (Mean Absolute Error), RMSE (Root Mean Squared Error) and R2 (coefficient of determination).
+[TableParagraph] These metrics provide a quantitative basis to study prediction errors and compare the performance of the implemented regression techniques. The evaluation results are displayed in Model Evaluation module so that interpretation of predictive usefulness of models can be done.
+[TableParagraph] 10. Dashboard and Prediction Engine Update
+[TableParagraph] The final step of the pipeline is to make the processed data and analytical outputs available on PoliScope dashboard. Updated information can be used for historical trend analysis, country exploration, comparative visualisation, statistical examination and model-based political stability estimation.
+[TableParagraph] Prediction Engine also allows users to see what would happen if selected macroeconomic indicators were adjusted hypothetically and changes in estimated political stability scores observed. These outputs are model-based statistical estimates not confirmed future political conditions or causal relationships.
+[TableParagraph] In summary, the system flowchart and data pipeline show how PoliScope ties together data preparation, statistical analysis, machine learning and interactive visualisation into one application. The system workflow describes how user requests are processed and presented; the data pipeline shows how historical datasets are transformed into information that can be used for analysis and prediction. Together these processes provide the operational basis of the analytical modules in the system and support implementation as described in Chapter 4.
+[TableParagraph] 3.6 System Design Diagrams
+[TableParagraph] System design diagrams show how the structure, functionality and processes of PoliScope are organized. How users interact with the application; how system operations take place; how data flows between components etc. These diagrams support the architecture and workflow described in previous sections because they show the design in a structured way (see Figure 5).
+[TableParagraph] The system design is presented by four diagrams: Use Case Diagram, Activity Diagram, Data Flow Diagram (DFD) and Entity Relationship Diagram (ERD). Each diagram addresses one aspect of PoliScope and helps us understand how it works as a whole.
+[TableParagraph] 3.6.1 Use Case Diagram
+[TableParagraph] Figure 3.4: Use Case Diagram of PoliScope
+[TableParagraph] The Use Case Diagram (Figure 3.4) shows interactions between users and the main functions of PoliScope. Users are researchers, analysts and people who want to explore political stability and macroeconomic information.
+[TableParagraph] The diagram shows the main functions available to users (global overview, country information, historical trends, comparison of countries, political stability prediction, scenario analysis, model evaluation results and upload datasets for processing). It shows what the system can do from the user’s perspective.
+[TableParagraph] 3.6.2. Activity Diagram
+[TableParagraph] In Figure 3.5 the Activity Diagram shows the sequence of activities in generating a political stability prediction. It shows how the user, Django backend and machine learning model interact during the prediction process.
+[TableParagraph] The user goes to Prediction Engine and selects a country. They can adjust selected macroeconomic indicators and then submit a prediction request. Django backend processes the input and communicates with the selected regression model to get an estimate of political stability score. This is returned to dashboard for visualization.
+[TableParagraph] Figure 3.5: Activity Diagram for Political Stability Prediction
+[TableParagraph] 3.6.3. Data Flow Diagram (DFD)
+[TableParagraph] The Level 1 Data Flow Diagram (Figure 3.6) shows how information flows between users, processing functions and data storage components in PoliScope. Information movement for data retrieval, analytical processing and prediction generation is shown here.
+[TableParagraph] The diagram shows three main processes: user requests, data processing and analysis and prediction. These processes talk to the system’s data stores and analytical components to provide information requested by users. The data, visualisations and predictions outputs are sent back through the web interface.
+[TableParagraph] Figure 3.6: Level 1 Data Flow Diagram of PoliScope
+[TableParagraph] 3.6.4. Entity Relationship Diagram (ERD)
+[TableParagraph] The Entity Relationship Diagram (Figure 3.7) shows how country information, indicators and historical observations could be organized in a relational database.
+[TableParagraph] The diagram shows three main entities: Country, Indicator and Observation. Country identifies individual countries; Indicator describes political stability and macroeconomic variables included in the analysis; Observation links a country and indicator to year and value recorded. These relationships show how historical observations can be organised so they can be retrieved consistently and analysed.
+[TableParagraph] Figure 3.7: Conceptual Entity Relationship Diagram for PoliScope
+[TableParagraph] All in all the system design diagrams give different views on PoliScope functionality and organisation: Use Case Diagram shows users; Activity Diagram describes the prediction process; Data Flow Diagram describes information movement; Entity Relationship Diagram represents conceptual organisation of historical data. These diagrams together form a basis for understanding the design of the application before implementation and testing are discussed in Chapter 4.
+[NormalWeb] 3.4 Database Design
+[] Database design is how information is structured, organised and related within a system. PoliScope uses SQLite as the database management system with Django as the framework to store historical political stability and macroeconomic data so that this information can be retrieved when needed. The database contains the information for country exploration (historical trends analysis), cross-country comparisons (historical trend comparison) etc. in the application.
+[] Figure 3.7 shows a conceptual ERD of PoliScope’s historical data organisation. There are three main entities in the diagram: Country, Indicator and Observation which represent how country information, economic and governance indicators and their historical values can be linked together.
+[] 1. Country Entity
+[] Country is the entity for countries included in the dataset. It contains identifying information (country identifier, country code, country name and geographical region). This information helps to identify and select countries for historical analysis and comparison.
+[] 2. Indicator Entity
+[] The Indicator entity contains the variables used in the analysis (political stability measurements and selected macroeconomic indicators). For each indicator information identifying it is associated with data source of that information and measurement unit. This structure makes different indicators distinguishable and interpretable consistently.
+[] 3. Observation Entity
+[] The Observation entity stores historical data values for a given country, indicator and year. It links country information to the governance or economic measurements associated with it so that changes over time can be analysed in a structured way.
+[] 4. Entity Relationships
+[] The conceptual database design has one-to-many relationships between Country and Observation entities and between Indicator and Observation entities. A country can have many historical observations but only one indicator may be recorded for multiple countries and years; each observation is thus associated with one country and one indicator.
+[] These relationships show how country-level data can be organised so that retrieval is consistent, historical analysis is possible and comparative visualisation is possible.
+[] The database design provides the conceptual framework for organizing historical information used by PoliScope. SQLite and Django help manage and retrieve application data so that analytical components and dashboard modules can access relevant observations. Implementation of the database and how it relates to other system components is discussed in Chapter 4.
+[NormalWeb] 3.5 Tools and Technologies
+[NormalWeb] Programming languages, software frameworks, analytical libraries, database technologies and visualisation tools were used to develop PoliScope. These technologies enable historical data processing, statistical analysis, machine learning and interactive web-based functionality to be integrated together. The tools were chosen according to their role in developing the analytical and application components of the system.
+[NormalWeb] Table 3.4: Tools and Technologies Used in PoliScope
+[NormalWeb] Tool / Technology
+[NormalWeb] Purpose
+[NormalWeb] Python
+[NormalWeb] Primary programming language for data processing, statistical analysis, machine learning, and backend operations.
+[NormalWeb] Django
+[NormalWeb] Web development framework used to manage application routes, backend operations, and integration between system components.
+[NormalWeb] Pandas
+[NormalWeb] Supports data cleaning, transformation, integration, and manipulation of historical datasets.
+[NormalWeb] NumPy
+[NormalWeb] Provides numerical computation and array operations required for data analysis and machine learning.
+[NormalWeb] Scikit-learn
+[NormalWeb] Supports the development and evaluation of Linear Regression and Random Forest Regression models.
+[NormalWeb] SQLite
+[NormalWeb] Relational database used to store and retrieve country-level historical observations and application data.
+[NormalWeb] HTML
+[] Defines the structure and content of the web-based dashboard.
+[NormalWeb] CSS
+[NormalWeb] Controls the appearance, layout, and visual presentation of the user interface.
+[NormalWeb] JavaScript
+[] Supports interactive dashboard functionality, user interactions, and communication with backend services.
+[NormalWeb] Chart.js
+[] Provides interactive charts for historical trends, statistical relationships, country comparisons, and model evaluation.
+[NormalWeb] Word Bank WGI and HDI
+[NormalWeb] Primary sources of historical political stability measurements and macroeconomic indicators.
+[NormalWeb] Git and GitHub
+[NormalWeb] Support source code management and version control.
+[NormalWeb] Render
+[NormalWeb] Cloud platform used for deploying the web application.
+[NormalWeb] Gunicorn and White Noise
+[NormalWeb] Support application serving and static-file management within the deployment environment.
+[w7sjnrxzl6krnffuzhqe] The analytical part of PoliScope is developed in Python, Pandas, NumPy and Scikit-learn (technologies for preparing historical datasets, statistical relationships analysis, model building and evaluation). Linear Regression and Random Forest Regression are implemented using Scikit-learn to estimate political stability from selected macroeconomic indicators.
+[w7sjnrxzl6krnffuzhqe] Django is the glue that holds the web application together by orchestrating communication between frontend, database and analytical services. SQLite manages historical data; HTML, CSS, JavaScript & Chart.js structure and interactive visualisation of the dashboard; all these technologies work together to allow users to see historical information and analytical results in a unified interface.
+[w7sjnrxzl6krnffuzhqe] Git and GitHub organise and manage the project source code. The application also has deployment configurations for Render (Gunicorn serves Django application; WhiteNoise manages static files).
+[w7sjnrxzl6krnffuzhqe] Overall, the tools and technologies selected provide the technical platform for data analysis, predictive modelling and interactive visualisation in PoliScope. Their use together supports system functionality but separates data processing from backend operations and frontend presentation.
+[NormalWeb] 3.8 Chapter Summary
+[] In this chapter we described the system analysis and design of PoliScope. We presented the methodology, requirements, architecture and technical components that make up the developed system. The Rapid Prototyping Model was used as development methodology: requirements analysis, system design, prototype development and evaluation were done iteratively. Functional, non-functional and technical requirements were identified to define the intended capabilities of the system and its operational characteristics.
+[] The chapter also described the overall system architecture (how frontend interface, Django backend, database and analytical/machine learning components interact with each other). The flowchart of the system and data pipeline showed how user requests are handled and historical data prepared for analysis and prediction. System design diagrams and conceptual database design were used to show how users interact with information flow and organisation of data. Tools and technologies that supported PoliScope development were also discussed.
+[] Overall, this chapter defined the technical design and development framework for PoliScope. The following chapter describes how to implement the system (data preprocessing, machine learning model development, dashboard functionality, testing procedures and evaluation results).
+[] CHAPTER 4 IMPLEMENTATION AND TESTING
+[NormalWeb] 4.1 Introduction
+[] In this chapter we present the implementation, testing and evaluation of PoliScope (web based political stability analysis and prediction system) developed using data science and machine learning techniques. Building on the system architecture, requirements and development methodology described in Chapter 3 this chapter details how the application is developed (how it is built), how its analytical and predictive components are integrated into a working platform (how the proposed system design is turned into a functional platform that can handle historical data processing, statistical analysis, political stability estimates generation and results visualisation through interactive visualisations).
+[] PoliScope is implemented in several steps: first we collect and prepare historical political stability data from the World Bank’s Worldwide Governance Indicators (WGI) and World Development Indicators (WDI), these datasets form the basis of the analytical functions of the system. Data preprocessing, integration and exploratory data analysis are performed to prepare information for statistical examination and predictive modelling; Chapter 2 describes development of Linear Regression and Random Forest Regression models including preparation of input features and procedures for training and evaluation of models.
+[] In addition to the machine learning parts PoliScope is also implemented as web application (Django framework) in this chapter. Backend services, data management functions and analytical models are integrated with frontend interface. Main modules of system implementation (Global Overview, Country Explorer, Trends and Analysis, Prediction Engine, Country Comparison, Model Evaluation and Data Pipeline) are also described. Screenshots and explanations of relevant interfaces are used to show how users use these functions and get access to analytical outputs.
+[] Testing and evaluation are also another important part of this chapter. Functional testing is used to check whether the implemented system does what it is supposed to do, machine learning evaluation measures how well the regression models predict (the MAE, RMSE and R² values) and quantitatively compares their estimates with observed political stability scores. Results are discussed in terms of the system objectives and limitations of estimating political stability using selected macroeconomic indicators.
+[] Overall, this chapter is about how PoliScope was technically implemented and evaluated. It shows the data preparation steps, machine learning development, system functionality and testing results so that evidence exists to evaluate the completed application against the objectives defined in Chapter 1. The chapter also lays the groundwork for discussing achievements, limitations and improvements of the project in Chapter 5.
+[NormalWeb] 4.2 Dataset Collection and Description
+[NormalWeb] PoliScope is developed using historical political stability and macroeconomic data from the World Bank. Secondary datasets (publicly available) are used to study relationships between selected economic indicators and political stability in different countries and time periods. There are two main sources of data for PoliScope: Worldwide Governance Indicators (WGI) and World Development Indicators (WDI). These provide governance measurements and economic variables needed for statistical analysis, comparative visualisation and machine learning-based prediction.
+[] 1. Worldwide Governance Indicators (WGI)
+[] The Worldwide Governance Indicators give country-level estimates of different dimensions of governance. In this project we are interested in Political Stability and Absence of Violence/Terrorism (PV.EST or GOV_WGI_PV.EST) according to the code in the data documentation for the project.
+[] This indicator measures perceptions of the likelihood of political instability and politically motivated violence. The estimate is continuous (generally between -2.5 and +2.5) where lower values mean weaker political stability and higher values stronger political stability. In PoliScope this measurement is target variable for regression models and main indicator in historical and cross country analysis.
+[] 2. World Development Indicators (WDI)
+[] World Development Indicators provide historical economic and demographic data for countries worldwide. PoliScope uses selected indicators to measure economic conditions alongside political stability; macroeconomic variables include GDP per capita, inflation and unemployment while the documented dataset also includes population and population growth indicators.
+[] These variables give different views on national economic and demographic conditions: GDP per capita is output per head of population, inflation measures changes in consumer prices and unemployment shows labour market conditions. Population and population growth provide additional demographic information for some analytical functions.
+[] The indicators documented for PoliScope are listed in Table 4.1.
+[] Indicator
+[] World Bank Code
+[] Data Source
+[] Political Stability and Absence of Violence/Terrorism
+[] PV.EST / GOV_WGI_PV.EST
+[] WGI
+[] GDP per capita (current US$)
+[] NY.GDP.PCAP.CD
+[] WDI
+[] Inflation, consumer prices (annual %)
+[] FP.CPI.TOTL.ZG
+[] WDI
+[] Unemployment, total (% of total labour force)
+[] SL.UEM.TOTL.ZS
+[] WDI
+[] Population, total
+[] SP.POP.TOTL
+[] WDI
+[] Population growth (annual %)
+[] SP.POP.GROW
+[] WDI
+[] 3. Dataset Coverage and Structure
+[] The bundled processed dataset documented for PoliScope contains observations from 41 selected countries (mostly 2000–2023), there are 994 country-year records in total, so it is a longitudinal dataset to study changes and differences between countries over time.
+[] Each observation refers to a country and year. Country identifiers, years of observation, political stability measurements and economic and demographic indicators are all part of the dataset. This structure allows the system to look at trends within countries as well as compare observations across selected countries.
+[] Though the app can ingest more historical World Bank data (observations from earlier years as well), it is bundled dataset that contains documented reference coverage for the project.
+[] 4. Data Collection and Import
+[] PoliScope allows historical data to be collected and imported in CSV format. Data can be downloaded from the official data sources of the World Bank and supplied to the system via its Data Pipeline module. The application accepts both World Bank style datasets (observations are grouped by year column) and structured datasets (country, year, indicator fields).
+[] The project also documents a World Bank API-based data collection function which allows another way of retrieving indicator observations. These data collection capabilities prepare country level datasets for further processing and analysis.
+[] In sum, the selected datasets are the empirical basis for PoliScope’s historical analysis, statistical testing and regression prediction functions. By combining governance measurements with economic and demographic indicators the project provides a data source to study patterns related to political stability. The steps used to clean, combine and prepare these observations are described in Section 4.3.
+[NormalWeb] 4.3 Data Preprocessing and Integration
+[] Data preprocessing is an important step in the development of PoliScope since historical political stability and macroeconomic datasets need to be organised into a consistent format before they can be used for statistical analysis and machine learning. The data from World Bank’s Worldwide Governance Indicators (WGI) and World Development Indicators (WDI) may have different structures, missing observations and variations in values of economic indicators. In order to prepare these datasets PoliScope has a data processing pipeline that supports data cleaning, transformation, missing-value handling and dataset integration.
+[] The preprocessing functions are done using Python data processing tools (Pandas and NumPy). They help prepare structured country level observations that can be used throughout the application.
+[ListParagraph] Data Format Identification and Transformation
+[] PoliScope supports two main CSV data structures: the World Bank’s wide-format dataset and a structured long format dataset.
+[] In wide format the observations are grouped in separate year columns whereas in long format each record has a country identifier, observation year and indicator values. The data processing pipeline recognizes which format was supplied and prepares information for further processing.
+[] This transformation lets datasets from different sources and formats be represented consistently so that they can later be integrated and analyzed together.
+[ListParagraph] Missing-Value Handling
+[] Historical datasets may have missing values because of differences in data availability between countries and years. PoliScope’s documented preprocessing pipeline provides linear and spline interpolation methods for estimating some missing observations in historical time series.
+[] These methods make use of observations available to estimate intermediate values and continuity in the processed data. However, interpolated values are estimates not direct measurements so they must be interpreted accordingly.
+[] The system documentation also describes fallback handling for datasets with political stability measurements but no complete macroeconomic information. This means that supported data processing operations can continue even if certain economic indicators are not available.
+[ListParagraph] Outlier Treatment
+[] Macroeconomic indicators may have extreme values due to unusual economic conditions or large changes over observation periods. PoliScope preprocessing pipeline uses winsorization to reduce the influence of extreme macroeconomic observations.
+[] Winsorization changes the values outside of thresholds rather than removing records entirely. This allows us to prepare numerical variables for further analysis (keeping the observations in the dataset).
+[ListParagraph] Dataset Integration
+[] After data cleaning, political stability and macroeconomic datasets are combined using common country identifiers and observation years. That is each country’s measurement of political stability is matched to the corresponding economic indicators for the same period.
+[] The integration returns a structured dataset with country information, historical political stability scores and some economic and demographic variables. Matching observations by country and year ensures consistent historical analysis and cross-country comparisons.
+[ListParagraph] Preparation of the Processed Dataset
+[] After preprocessing and integration the data is organized for use by PoliScope’s analytical and predictive components. The processed observations form the basis for exploratory data analysis, statistical visualisation, feature preparation and regression modelling.
+[] The Data Pipeline module of the system allows compatible CSV files to be processed and prepared observations are synced with application database. This links the preprocessing stage with other analytical functions provided by dashboard.
+[] Taken together, the preprocessing and integration steps prepare historical political stability and macroeconomic information for analysis: format transformation, missing-value handling, outlier treatment and country-year integration are supported by the pipeline so that a consistent dataset is prepared for the next stage of PoliScope. Characteristics and statistical relationships in processed data are discussed further in Section 4.4.
+[NormalWeb] 4.4 Exploratory Data Analysis
+[NormalWeb] EDA was used to explore characteristics, historical patterns and statistical relationships in the political stability and macroeconomic dataset used in PoliScope so that we can understand how political stability varies across countries and time periods before building predictive models. Historical trend visualization; Stability distribution analysis; Correlation analysis; Scatterplot analysis are some of the EDA functions available in PoliScope dashboard for interpretation of historical observations.
+[NormalWeb] Historical Political Stability Distribution:
+[NormalWeb] Figure 4.1: Historical political stability heat map across countries.
+[] In Fig. 4.1 we show a historical stability heatmap illustrating the distribution of political stability in countries included in PoliScope (horizontal axis: observation years; vertical axis: individual countries). Different colours are used to represent relative political stability levels (red for low and green for high).
+[] In the heatmap, we can see that countries like Singapore, New Zealand, Norway and Sweden are always in higher stability range whereas Iraq, Pakistan, Nigeria and Ukraine are mostly in lower stability range. These patterns show political stability variation among selected countries and observation periods.
+[ListParagraph] Historical Trend Analysis
+[] Figure 4.2: Historical Political Stability Trend of the Selected Country
+[] Historical trend analysis was carried out to study changes in political stability over time. Figure 4.2 shows a line chart generated by PoliScope that plots historical political stability estimates from 1996 to 2024 for the selected country.
+[] The trend in political stability is downward during the earlier observation years (low point ~ -2.15 in mid 2000s), then it improves after 2012 but less so later on and annotations for major historical events (Sept 11 attacks, global financial crisis, COVID-19 pandemic).
+[] These annotations give historical context for interpreting changes in political stability. An event does not imply a causal relationship with a change in the indicator; just because an event occurred alongside a change in the indicator it does not mean that there was a causal link between them.
+[ListParagraph] Correlation Analysis
+[] Figure 4.3: Correlation Heatmap of Political Stability and Macroeconomic Indicators
+[] Correlation analysis was used to investigate statistical relationships between political stability and selected macro indicators (GDP per capita, inflation, unemployment and population). PoliScope shows these relationships through a correlation heatmap using Pearson’s correlation coefficient (see Figure 4.3).
+[] In the dashboard output captured by the above code, correlation matrix coefficients for all relationships involving macroeconomic indicators were 0.00 (stability variable had a self-correlation of 1.00; others diagonal values also zero).
+[] These results should be interpreted cautiously. Zero correlation does not mean that two variables are uncorrelated when one or both contain insufficient variation; the values shown above suggest that the current analysis output may be sensitive to constant macroeconomic values or substituted macroeconomic values. So, the heatmap shows what the correlation analysis function does but not enough evidence to draw conclusions about how strong the relationships between political stability and selected economic indicators actually are
+[] 4.5              Feature Selection and Engineering
+[TableParagraph] 4.6              Machine Learning Model Implementation
+[TableParagraph] 4.6.1       Linear Regression
+[TableParagraph] 4.6.2       Random Forest Regression
+[TableParagraph] 4.6.3       Model Training and Testing
+[TableParagraph] 4.7              System Implementation
+[TableParagraph] 4.7.1       Django Backed
+[TableParagraph] 4.7.2       Frontend and Visualization
+[TableParagraph] 4.7.3       Machine Learning Integration
+[TableParagraph] 4.8              User Interface Implementation
+[TableParagraph] 4.8.1       Global Overview
+[TableParagraph] 4.8.2       Country Explorer
+[TableParagraph] 4.8.3       Trends and Analysis
+[TableParagraph] 4.8.4       Prediction Engine
+[TableParagraph] 4.8.5       Country Comparison
+[TableParagraph] 4.8.6       Model Evaluation
+[TableParagraph] 4.8.7       Data Pipeline
+[TableParagraph] 4.9              System Testing
+[TableParagraph] 4.10            Machine Learning Model Evaluation
+[TableParagraph] 4.11            Results and Discussion
+[TableParagraph] 4.12            Chapter Summary
+[] REFERENCES
+[BodyText] J. A. Peterson and R. Brown, “Advances in AI-assisted surgery,” IEEE Trans. Med. Robotics, vol. 25, no. 4, pp. 112-126, Apr. 2023.
+[BodyText] J. A. Peterson and R. Brown, “Advances in AI-assisted surgery,” IEEE Trans. Med. Robotics, vol. 25, no. 4, pp. 112-126, Apr. 2023.
+[BodyText] J. A. Peterson and R. Brown, “Advances in AI-assisted surgery,” IEEE Trans. Med. Robotics, vol. 25, no. 4, pp. 112-126, Apr. 2023.

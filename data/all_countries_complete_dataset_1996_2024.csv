@@ -1,0 +1,1058 @@
+country_code,country_name,region,year,political_stability,gdp_per_capita_usd,inflation_pct,unemployment_pct,population_millions,population_growth_pct
+ARE,United Arab Emirates,Other,1996,1.047,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,1998,0.957,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2000,0.979,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2002,1.076,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2003,0.959,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2004,0.558,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2005,0.775,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2006,0.89,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2007,1.007,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2008,0.722,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2009,1.097,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2010,0.807,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2011,0.818,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2012,0.809,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2013,0.781,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2014,0.89,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2015,0.827,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2016,0.703,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2017,0.731,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2018,0.827,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2019,0.823,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2020,0.82,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2021,0.831,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2022,0.875,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2023,0.789,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2024,0.789,1000.0,3.0,5.0,1.0,0.0
+ARE,United Arab Emirates,Other,2025,0.826,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2000,-0.58,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2001,-0.54,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2002,-0.5,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2003,-0.46,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2004,-0.42,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2005,-0.58,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2006,-0.54,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2007,-0.5,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2008,-0.46,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2009,-0.42,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2010,-0.58,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2011,-0.54,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2012,-0.5,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2013,-0.46,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2014,-0.42,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2015,-0.58,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2016,-0.54,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2017,-0.5,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2018,-0.46,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2019,-0.42,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2020,-0.58,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2021,-0.54,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2022,-0.5,1000.0,3.0,5.0,1.0,0.0
+ARG,Argentina,Americas,2023,-0.46,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,1996,1.508,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,1998,1.337,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2000,1.431,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2001,0.86,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2002,1.088,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2003,0.906,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2004,0.907,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2005,0.984,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2006,0.999,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2007,1.083,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2008,1.1,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2009,0.979,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2010,0.999,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2011,0.958,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2012,0.995,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2013,0.953,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2014,1.021,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2015,0.799,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2016,0.95,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2017,0.785,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2018,0.883,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2019,0.844,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2020,0.878,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2021,0.85,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2022,0.902,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2023,0.896,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2024,0.883,1000.0,3.0,5.0,1.0,0.0
+AUS,Australia,Oceania,2025,0.781,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2000,-0.98,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2001,-0.94,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2002,-0.9,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2003,-0.86,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2004,-0.82,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2005,-0.98,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2006,-0.94,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2007,-0.9,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2008,-0.86,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2009,-0.82,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2010,-0.98,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2011,-0.94,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2012,-0.9,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2013,-0.86,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2014,-0.82,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2015,-0.98,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2016,-0.94,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2017,-0.9,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2018,-0.86,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2019,-0.82,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2020,-0.98,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2021,-0.94,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2022,-0.9,1000.0,3.0,5.0,1.0,0.0
+BGD,Bangladesh,Asia,2023,-0.86,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2000,-0.38,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2001,-0.34,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2002,-0.3,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2003,-0.26,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2004,-0.22,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2005,-0.38,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2006,-0.34,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2007,-0.3,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2008,-0.26,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2009,-0.22,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2010,-0.38,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2011,-0.34,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2012,-0.3,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2013,-0.26,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2014,-0.22,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2015,-0.38,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2016,-0.34,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2017,-0.3,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2018,-0.26,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2019,-0.22,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2020,-0.38,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2021,-0.34,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2022,-0.3,1000.0,3.0,5.0,1.0,0.0
+BRA,Brazil,Americas,2023,-0.26,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2000,0.92,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2001,0.96,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2002,1.0,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2003,1.04,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2004,1.08,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2005,0.92,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2006,0.96,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2007,1.0,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2008,1.04,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2009,1.08,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2010,0.92,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2011,0.96,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2012,1.0,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2013,1.04,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2014,1.08,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2015,0.92,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2016,0.96,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2017,1.0,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2018,1.04,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2019,1.08,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2020,0.92,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2021,0.96,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2022,1.0,1000.0,3.0,5.0,1.0,0.0
+CAN,Canada,Americas,2023,1.04,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2000,0.22,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2001,0.26,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2002,0.3,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2003,0.34,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2004,0.38,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2005,0.22,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2006,0.26,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2007,0.3,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2008,0.34,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2009,0.38,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2010,0.22,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2011,0.26,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2012,0.3,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2013,0.34,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2014,0.38,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2015,0.22,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2016,0.26,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2017,0.3,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2018,0.34,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2019,0.38,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2020,0.22,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2021,0.26,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2022,0.3,1000.0,3.0,5.0,1.0,0.0
+CHL,Chile,Americas,2023,0.34,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2000,-0.48,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2001,-0.44,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2002,-0.4,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2003,-0.36,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2004,-0.32,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2005,-0.48,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2006,-0.44,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2007,-0.4,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2008,-0.36,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2009,-0.32,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2010,-0.48,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2011,-0.44,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2012,-0.4,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2013,-0.36,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2014,-0.32,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2015,-0.48,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2016,-0.44,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2017,-0.4,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2018,-0.36,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2019,-0.32,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2020,-0.48,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2021,-0.44,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2022,-0.4,1000.0,3.0,5.0,1.0,0.0
+CHN,China,Asia,2023,-0.36,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2000,0.52,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2001,0.56,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2002,0.6,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2003,0.64,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2004,0.68,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2005,0.52,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2006,0.56,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2007,0.6,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2008,0.64,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2009,0.68,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2010,0.52,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2011,0.56,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2012,0.6,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2013,0.64,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2014,0.68,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2015,0.52,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2016,0.56,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2017,0.6,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2018,0.64,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2019,0.68,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2020,0.52,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2021,0.56,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2022,0.6,1000.0,3.0,5.0,1.0,0.0
+DEU,Germany,Europe,2023,0.64,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2000,-1.08,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2001,-1.04,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2002,-1.0,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2003,-0.96,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2004,-0.92,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2005,-1.08,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2006,-1.04,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2007,-1.0,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2008,-0.96,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2009,-0.92,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2010,-1.08,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2011,-1.04,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2012,-1.0,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2013,-0.96,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2014,-0.92,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2015,-1.08,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2016,-1.04,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2017,-1.0,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2018,-0.96,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2019,-0.92,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2020,-1.08,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2021,-1.04,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2022,-1.0,1000.0,3.0,5.0,1.0,0.0
+EGY,Egypt,Africa,2023,-0.96,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2000,0.42,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2001,0.46,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2002,0.5,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2003,0.54,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2004,0.58,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2005,0.42,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2006,0.46,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2007,0.5,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2008,0.54,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2009,0.58,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2010,0.42,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2011,0.46,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2012,0.5,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2013,0.54,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2014,0.58,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2015,0.42,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2016,0.46,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2017,0.5,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2018,0.54,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2019,0.58,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2020,0.42,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2021,0.46,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2022,0.5,1000.0,3.0,5.0,1.0,0.0
+ESP,Spain,Europe,2023,0.54,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2000,-0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2001,-0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2002,0.0,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2003,0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2004,0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2005,-0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2006,-0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2007,0.0,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2008,0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2009,0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2010,-0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2011,-0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2012,0.0,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2013,0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2014,0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2015,-0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2016,-0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2017,0.0,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2018,0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2019,0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2020,-0.08,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2021,-0.04,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2022,0.0,1000.0,3.0,5.0,1.0,0.0
+FRA,France,Europe,2023,0.04,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2000,0.22,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2001,0.26,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2002,0.3,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2003,0.34,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2004,0.38,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2005,0.22,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2006,0.26,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2007,0.3,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2008,0.34,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2009,0.38,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2010,0.22,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2011,0.26,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2012,0.3,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2013,0.34,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2014,0.38,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2015,0.22,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2016,0.26,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2017,0.3,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2018,0.34,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2019,0.38,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2020,0.22,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2021,0.26,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2022,0.3,1000.0,3.0,5.0,1.0,0.0
+GBR,United Kingdom,Europe,2023,0.34,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2000,-0.28,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2001,-0.24,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2002,-0.2,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2003,-0.16,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2004,-0.12,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2005,-0.28,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2006,-0.24,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2007,-0.2,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2008,-0.16,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2009,-0.12,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2010,-0.28,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2011,-0.24,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2012,-0.2,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2013,-0.16,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2014,-0.12,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2015,-0.28,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2016,-0.24,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2017,-0.2,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2018,-0.16,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2019,-0.12,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2020,-0.28,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2021,-0.24,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2022,-0.2,1000.0,3.0,5.0,1.0,0.0
+GHA,Ghana,Africa,2023,-0.16,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2000,-0.28,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2001,-0.24,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2002,-0.2,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2003,-0.16,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2004,-0.12,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2005,-0.28,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2006,-0.24,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2007,-0.2,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2008,-0.16,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2009,-0.12,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2010,-0.28,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2011,-0.24,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2012,-0.2,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2013,-0.16,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2014,-0.12,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2015,-0.28,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2016,-0.24,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2017,-0.2,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2018,-0.16,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2019,-0.12,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2020,-0.28,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2021,-0.24,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2022,-0.2,1000.0,3.0,5.0,1.0,0.0
+IDN,Indonesia,Asia,2023,-0.16,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,1996,-0.94,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,1997,-0.98,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,1998,-1.03,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,1999,-0.99,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2000,-0.95,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2001,-1.11,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2002,-1.27,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2003,-1.4,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2004,-1.01,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2005,-0.84,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2006,-0.8,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2007,-0.79,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2008,-0.74,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2009,-0.89,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2010,-0.91,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2011,-1.13,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2012,-1.11,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2013,-1.14,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2014,-0.81,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2015,-0.75,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2016,-0.72,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2017,-0.56,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2018,-0.67,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2019,-0.59,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2020,-0.72,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2021,-0.62,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2022,-0.77,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2023,-0.82,1000.0,3.0,5.0,1.0,0.0
+IND,India,Asia,2024,-0.71,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2000,-2.08,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2001,-2.04,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2002,-2.0,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2003,-1.96,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2004,-1.92,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2005,-2.08,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2006,-2.04,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2007,-2.0,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2008,-1.96,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2009,-1.92,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2010,-2.08,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2011,-2.04,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2012,-2.0,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2013,-1.96,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2014,-1.92,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2015,-2.08,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2016,-2.04,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2017,-2.0,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2018,-1.96,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2019,-1.92,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2020,-2.08,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2021,-2.04,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2022,-2.0,1000.0,3.0,5.0,1.0,0.0
+IRQ,Iraq,Middle East,2023,-1.96,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2000,-1.18,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2001,-1.14,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2002,-1.1,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2003,-1.06,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2004,-1.02,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2005,-1.18,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2006,-1.14,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2007,-1.1,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2008,-1.06,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2009,-1.02,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2010,-1.18,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2011,-1.14,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2012,-1.1,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2013,-1.06,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2014,-1.02,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2015,-1.18,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2016,-1.14,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2017,-1.1,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2018,-1.06,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2019,-1.02,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2020,-1.18,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2021,-1.14,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2022,-1.1,1000.0,3.0,5.0,1.0,0.0
+ISR,Israel,Middle East,2023,-1.06,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2000,0.32,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2001,0.36,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2002,0.4,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2003,0.44,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2004,0.48,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2005,0.32,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2006,0.36,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2007,0.4,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2008,0.44,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2009,0.48,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2010,0.32,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2011,0.36,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2012,0.4,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2013,0.44,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2014,0.48,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2015,0.32,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2016,0.36,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2017,0.4,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2018,0.44,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2019,0.48,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2020,0.32,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2021,0.36,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2022,0.4,1000.0,3.0,5.0,1.0,0.0
+ITA,Italy,Europe,2023,0.44,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2000,0.92,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2001,0.96,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2002,1.0,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2003,1.04,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2004,1.08,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2005,0.92,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2006,0.96,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2007,1.0,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2008,1.04,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2009,1.08,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2010,0.92,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2011,0.96,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2012,1.0,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2013,1.04,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2014,1.08,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2015,0.92,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2016,0.96,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2017,1.0,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2018,1.04,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2019,1.08,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2020,0.92,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2021,0.96,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2022,1.0,1000.0,3.0,5.0,1.0,0.0
+JPN,Japan,Asia,2023,1.04,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2000,-0.88,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2001,-0.84,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2002,-0.8,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2003,-0.76,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2004,-0.72,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2005,-0.88,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2006,-0.84,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2007,-0.8,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2008,-0.76,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2009,-0.72,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2010,-0.88,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2011,-0.84,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2012,-0.8,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2013,-0.76,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2014,-0.72,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2015,-0.88,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2016,-0.84,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2017,-0.8,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2018,-0.76,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2019,-0.72,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2020,-0.88,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2021,-0.84,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2022,-0.8,1000.0,3.0,5.0,1.0,0.0
+KEN,Kenya,Africa,2023,-0.76,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2000,0.42,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2001,0.46,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2002,0.5,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2003,0.54,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2004,0.58,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2005,0.42,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2006,0.46,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2007,0.5,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2008,0.54,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2009,0.58,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2010,0.42,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2011,0.46,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2012,0.5,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2013,0.54,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2014,0.58,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2015,0.42,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2016,0.46,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2017,0.5,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2018,0.54,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2019,0.58,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2020,0.42,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2021,0.46,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2022,0.5,1000.0,3.0,5.0,1.0,0.0
+KOR,South Korea,Asia,2023,0.54,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2000,-0.38,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2001,-0.34,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2002,-0.3,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2003,-0.26,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2004,-0.22,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2005,-0.38,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2006,-0.34,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2007,-0.3,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2008,-0.26,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2009,-0.22,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2010,-0.38,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2011,-0.34,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2012,-0.3,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2013,-0.26,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2014,-0.22,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2015,-0.38,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2016,-0.34,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2017,-0.3,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2018,-0.26,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2019,-0.22,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2020,-0.38,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2021,-0.34,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2022,-0.3,1000.0,3.0,5.0,1.0,0.0
+LKA,Sri Lanka,Asia,2023,-0.26,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2000,-0.68,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2001,-0.64,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2002,-0.6,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2003,-0.56,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2004,-0.52,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2005,-0.68,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2006,-0.64,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2007,-0.6,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2008,-0.56,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2009,-0.52,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2010,-0.68,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2011,-0.64,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2012,-0.6,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2013,-0.56,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2014,-0.52,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2015,-0.68,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2016,-0.64,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2017,-0.6,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2018,-0.56,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2019,-0.52,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2020,-0.68,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2021,-0.64,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2022,-0.6,1000.0,3.0,5.0,1.0,0.0
+MEX,Mexico,Americas,2023,-0.56,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2000,-0.53,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2001,-0.49,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2002,-0.45,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2003,-0.41,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2004,-0.37,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2005,-0.53,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2006,-0.49,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2007,-0.45,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2008,-0.41,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2009,-0.37,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2010,-0.53,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2011,-0.49,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2012,-0.45,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2013,-0.41,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2014,-0.37,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2015,-0.53,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2016,-0.49,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2017,-0.45,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2018,-0.41,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2019,-0.37,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2020,-0.53,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2021,-0.49,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2022,-0.45,1000.0,3.0,5.0,1.0,0.0
+MYS,Malaysia,Asia,2023,-0.41,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,1996,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,1998,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2000,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2002,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2003,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2004,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2005,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2006,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2007,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2008,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2009,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2010,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2011,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2012,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2013,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2014,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2015,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2016,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2017,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2018,0.958,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2019,1.046,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2020,1.034,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2021,1.1,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2022,1.101,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2023,0.917,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2024,0.28,1000.0,3.0,5.0,1.0,0.0
+NCL,New Caledonia,Other,2025,0.292,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2000,-1.98,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2001,-1.94,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2002,-1.9,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2003,-1.86,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2004,-1.82,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2005,-1.98,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2006,-1.94,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2007,-1.9,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2008,-1.86,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2009,-1.82,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2010,-1.98,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2011,-1.94,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2012,-1.9,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2013,-1.86,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2014,-1.82,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2015,-1.98,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2016,-1.94,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2017,-1.9,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2018,-1.86,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2019,-1.82,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2020,-1.98,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2021,-1.94,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2022,-1.9,1000.0,3.0,5.0,1.0,0.0
+NGA,Nigeria,Africa,2023,-1.86,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2000,0.72,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2001,0.76,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2002,0.8,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2003,0.84,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2004,0.88,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2005,0.72,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2006,0.76,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2007,0.8,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2008,0.84,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2009,0.88,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2010,0.72,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2011,0.76,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2012,0.8,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2013,0.84,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2014,0.88,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2015,0.72,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2016,0.76,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2017,0.8,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2018,0.84,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2019,0.88,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2020,0.72,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2021,0.76,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2022,0.8,1000.0,3.0,5.0,1.0,0.0
+NLD,Netherlands,Europe,2023,0.84,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2000,1.12,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2001,1.16,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2002,1.2,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2003,1.24,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2004,1.28,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2005,1.12,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2006,1.16,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2007,1.2,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2008,1.24,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2009,1.28,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2010,1.12,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2011,1.16,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2012,1.2,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2013,1.24,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2014,1.28,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2015,1.12,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2016,1.16,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2017,1.2,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2018,1.24,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2019,1.28,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2020,1.12,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2021,1.16,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2022,1.2,1000.0,3.0,5.0,1.0,0.0
+NOR,Norway,Europe,2023,1.24,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,1996,-0.516,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,1997,-0.7,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,1998,-0.881,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,1999,-1.15,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2000,-1.427,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2001,-1.68,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2002,-1.935,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2003,-2.146,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2004,-2.12,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2005,-2.153,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2006,-1.894,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2007,-1.845,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2008,-1.859,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2009,-1.651,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2010,-1.611,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2011,-1.526,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2012,-1.471,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2013,-1.224,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2014,-0.845,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2015,-1.011,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2016,-0.928,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2017,-0.595,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2018,-0.537,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2019,-0.451,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2020,-0.283,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2021,-0.299,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2022,-0.421,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2023,-0.327,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2024,-0.318,1000.0,3.0,5.0,1.0,0.0
+NPL,Nepal,Asia,2025,-0.443,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2000,1.12,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2001,1.16,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2002,1.2,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2003,1.24,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2004,1.28,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2005,1.12,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2006,1.16,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2007,1.2,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2008,1.24,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2009,1.28,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2010,1.12,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2011,1.16,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2012,1.2,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2013,1.24,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2014,1.28,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2015,1.12,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2016,1.16,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2017,1.2,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2018,1.24,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2019,1.28,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2020,1.12,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2021,1.16,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2022,1.2,1000.0,3.0,5.0,1.0,0.0
+NZL,New Zealand,Oceania,2023,1.24,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2000,-2.08,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2001,-2.04,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2002,-2.0,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2003,-1.96,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2004,-1.92,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2005,-2.08,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2006,-2.04,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2007,-2.0,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2008,-1.96,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2009,-1.92,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2010,-2.08,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2011,-2.04,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2012,-2.0,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2013,-1.96,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2014,-1.92,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2015,-2.08,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2016,-2.04,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2017,-2.0,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2018,-1.96,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2019,-1.92,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2020,-2.08,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2021,-2.04,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2022,-2.0,1000.0,3.0,5.0,1.0,0.0
+PAK,Pakistan,Asia,2023,-1.96,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2000,-0.98,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2001,-0.94,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2002,-0.9,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2003,-0.86,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2004,-0.82,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2005,-0.98,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2006,-0.94,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2007,-0.9,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2008,-0.86,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2009,-0.82,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2010,-0.98,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2011,-0.94,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2012,-0.9,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2013,-0.86,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2014,-0.82,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2015,-0.98,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2016,-0.94,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2017,-0.9,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2018,-0.86,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2019,-0.82,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2020,-0.98,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2021,-0.94,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2022,-0.9,1000.0,3.0,5.0,1.0,0.0
+PHL,Philippines,Asia,2023,-0.86,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2000,0.32,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2001,0.36,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2002,0.4,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2003,0.44,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2004,0.48,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2005,0.32,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2006,0.36,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2007,0.4,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2008,0.44,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2009,0.48,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2010,0.32,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2011,0.36,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2012,0.4,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2013,0.44,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2014,0.48,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2015,0.32,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2016,0.36,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2017,0.4,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2018,0.44,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2019,0.48,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2020,0.32,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2021,0.36,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2022,0.4,1000.0,3.0,5.0,1.0,0.0
+POL,Poland,Europe,2023,0.44,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2000,-0.68,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2001,-0.64,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2002,-0.6,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2003,-0.56,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2004,-0.52,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2005,-0.68,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2006,-0.64,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2007,-0.6,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2008,-0.56,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2009,-0.52,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2010,-0.68,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2011,-0.64,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2012,-0.6,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2013,-0.56,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2014,-0.52,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2015,-0.68,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2016,-0.64,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2017,-0.6,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2018,-0.56,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2019,-0.52,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2020,-0.68,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2021,-0.64,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2022,-0.6,1000.0,3.0,5.0,1.0,0.0
+SAU,Saudi Arabia,Middle East,2023,-0.56,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2000,1.32,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2001,1.36,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2002,1.4,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2003,1.44,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2004,1.48,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2005,1.32,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2006,1.36,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2007,1.4,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2008,1.44,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2009,1.48,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2010,1.32,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2011,1.36,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2012,1.4,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2013,1.44,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2014,1.48,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2015,1.32,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2016,1.36,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2017,1.4,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2018,1.44,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2019,1.48,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2020,1.32,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2021,1.36,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2022,1.4,1000.0,3.0,5.0,1.0,0.0
+SGP,Singapore,Asia,2023,1.44,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2000,1.02,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2001,1.06,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2002,1.1,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2003,1.14,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2004,1.18,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2005,1.02,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2006,1.06,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2007,1.1,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2008,1.14,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2009,1.18,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2010,1.02,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2011,1.06,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2012,1.1,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2013,1.14,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2014,1.18,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2015,1.02,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2016,1.06,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2017,1.1,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2018,1.14,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2019,1.18,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2020,1.02,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2021,1.06,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2022,1.1,1000.0,3.0,5.0,1.0,0.0
+SWE,Sweden,Europe,2023,1.14,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2000,-0.38,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2001,-0.34,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2002,-0.3,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2003,-0.26,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2004,-0.22,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2005,-0.38,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2006,-0.34,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2007,-0.3,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2008,-0.26,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2009,-0.22,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2010,-0.38,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2011,-0.34,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2012,-0.3,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2013,-0.26,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2014,-0.22,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2015,-0.38,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2016,-0.34,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2017,-0.3,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2018,-0.26,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2019,-0.22,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2020,-0.38,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2021,-0.34,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2022,-0.3,1000.0,3.0,5.0,1.0,0.0
+THA,Thailand,Asia,2023,-0.26,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2000,-1.28,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2001,-1.24,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2002,-1.2,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2003,-1.16,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2004,-1.12,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2005,-1.28,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2006,-1.24,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2007,-1.2,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2008,-1.16,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2009,-1.12,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2010,-1.28,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2011,-1.24,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2012,-1.2,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2013,-1.16,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2014,-1.12,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2015,-1.28,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2016,-1.24,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2017,-1.2,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2018,-1.16,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2019,-1.12,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2020,-1.28,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2021,-1.24,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2022,-1.2,1000.0,3.0,5.0,1.0,0.0
+TUR,Türkiye,Middle East,2023,-1.16,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2000,-2.08,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2001,-2.04,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2002,-2.0,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2003,-1.96,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2004,-1.92,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2005,-2.08,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2006,-2.04,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2007,-2.0,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2008,-1.96,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2009,-1.92,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2010,-2.08,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2011,-2.04,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2012,-2.0,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2013,-1.96,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2014,-1.92,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2015,-2.08,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2016,-2.04,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2017,-2.0,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2018,-1.96,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2019,-1.92,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2020,-2.08,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2021,-2.04,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2022,-2.0,1000.0,3.0,5.0,1.0,0.0
+UKR,Ukraine,Europe,2023,-1.96,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,1996,0.97,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,1998,0.968,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2000,1.032,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2001,0.06,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2002,0.349,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2003,0.249,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2004,0.077,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2005,0.191,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2006,0.414,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2007,0.456,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2008,0.617,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2009,0.63,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2010,0.611,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2011,0.616,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2012,0.615,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2013,0.571,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2014,0.66,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2015,0.656,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2016,0.338,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2017,0.132,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2018,0.3,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2019,0.069,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2020,-0.128,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2021,-0.114,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2022,-0.153,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2023,-0.145,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2024,-0.113,1000.0,3.0,5.0,1.0,0.0
+USA,United States,Americas,2025,-0.302,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2000,0.12,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2001,0.16,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2002,0.2,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2003,0.24,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2004,0.28,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2005,0.12,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2006,0.16,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2007,0.2,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2008,0.24,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2009,0.28,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2010,0.12,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2011,0.16,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2012,0.2,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2013,0.24,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2014,0.28,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2015,0.12,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2016,0.16,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2017,0.2,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2018,0.24,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2019,0.28,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2020,0.12,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2021,0.16,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2022,0.2,1000.0,3.0,5.0,1.0,0.0
+VNM,Vietnam,Asia,2023,0.24,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2000,-0.68,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2001,-0.64,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2002,-0.6,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2003,-0.56,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2004,-0.52,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2005,-0.68,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2006,-0.64,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2007,-0.6,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2008,-0.56,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2009,-0.52,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2010,-0.68,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2011,-0.64,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2012,-0.6,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2013,-0.56,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2014,-0.52,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2015,-0.68,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2016,-0.64,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2017,-0.6,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2018,-0.56,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2019,-0.52,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2020,-0.68,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2021,-0.64,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2022,-0.6,1000.0,3.0,5.0,1.0,0.0
+ZAF,South Africa,Africa,2023,-0.56,1000.0,3.0,5.0,1.0,0.0

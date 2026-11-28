@@ -1,0 +1,77 @@
+{% load static %}
+<section class="page on" id="p-global">
+  <div class="gh" id="gh"></div>
+  <div class="g-insight" id="gins" aria-live="polite"></div>
+  <div class="gx2">
+    <div class="c">
+      <h3>Early-warning alerts <span class="mu" id="al-n"></span></h3>
+      <div id="gal"></div>
+    </div>
+    <div class="c">
+      <h3>Stability by region <span class="mu">(average)</span></h3>
+      <div class="cv"><canvas id="c-greg"></canvas></div>
+    </div>
+  </div>
+  <div class="c gsc">
+    <h3>Every country on one scale <span class="mu" id="go-y"></span></h3>
+    <div class="spw in" id="gsp"></div>
+  </div>
+  <div class="gx">
+    <div class="c">
+      <h3 id="g-tr-title">Global stability trajectory</h3>
+      <div class="cv" style="height:340px"><canvas id="c-gtr"></canvas></div>
+    </div>
+    <div class="c">
+      <h3>Biggest movers <span class="mu" id="gmy"></span></h3>
+      <div class="mvh">Improving</div>
+      <div id="gup"></div>
+      <div class="mvh">Declining</div>
+      <div id="gdn"></div>
+    </div>
+  </div>
+  <div class="grisk" id="grisk" role="group" aria-label="Filter directory by risk"></div>
+  <div class="c" style="margin-bottom:16px">
+    <h3>Stability extremes <span class="mu" id="gx-y"></span></h3>
+    <div class="gtop">
+      <div><h5>Most stable</h5><div id="gtop"></div></div>
+      <div><h5>Least stable</h5><div id="gbot"></div></div>
+    </div>
+  </div>
+  <div class="c" style="margin-bottom:16px">
+    <h3>Watchlist <span class="mu" id="gw-n"></span></h3>
+    <div id="gwl"></div>
+  </div>
+  <div class="c gdir">
+    <h3>Country directory <span class="mu" id="gn" aria-live="polite"></span></h3>
+    <div class="gtb">
+      <div class="gs">
+        <svg class="ic" style="position:absolute;left:10px;top:9px;color:var(--mu)" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input id="gq" type="search" placeholder="Search by name or code" aria-label="Search countries" autocomplete="off">
+      </div>
+      <div class="gsegs" id="gseg" role="group" aria-label="Filter by risk">
+        <button data-r="all" class="on">All<i></i></button>
+        <button data-r="bad" style="--c:var(--bad)">High risk<i></i></button>
+        <button data-r="wa" style="--c:var(--wa)">Moderate<i></i></button>
+        <button data-r="ok" style="--c:var(--ok)">Low risk<i></i></button>
+      </div>
+      <select id="gsort" aria-label="Sort countries">
+        <option value="s-">Most stable first</option>
+        <option value="s+">Least stable first</option>
+        <option value="d-">Most improved (5y)</option>
+        <option value="d+">Most declined (5y)</option>
+        <option value="n">Name A–Z</option>
+        <option value="g-">Highest GDP per capita</option>
+        <option value="i-">Highest inflation</option>
+      </select>
+      <select id="greg" aria-label="Filter by region"><option value="all">All regions</option></select>
+      <div class="gv" id="gview" role="group" aria-label="Layout">
+        <button data-v="t" aria-label="Table view" title="Table"><svg class="ic" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <button data-v="c" aria-label="Card view" title="Cards"><svg class="ic" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
+      </div>
+    </div>
+    <div class="gmix" id="gmix" aria-hidden="true"></div>
+    <div id="gdl" aria-live="polite"></div>
+  </div>
+</section>

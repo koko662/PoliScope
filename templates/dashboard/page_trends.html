@@ -1,0 +1,57 @@
+{% load static %}
+<section class="page" id="p-trends">
+  <div class="c g" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+    <b id="tr-name"></b>
+    <span class="mu">Compare with</span>
+    <select id="cmp" aria-label="Compare with country 1"></select>
+    <select id="cmp2" aria-label="Compare with country 2"></select>
+    <select id="cmp3" aria-label="Compare with country 3"></select>
+    <label class="mu"><input type="checkbox" id="pool"> Use all countries (<span id="pool-yr">latest</span>)</label>
+  </div>
+  <div class="c g">
+    <h3>Political Stability Over Time</h3>
+    <div class="cv"><canvas id="c-stab"></canvas></div>
+  </div>
+  <div class="g g4" id="minis"></div>
+  <div class="g g2">
+    <div class="c">
+      <h3>Correlation Heatmap</h3>
+      <div class="hm" id="hm"></div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:10px" class="mu">
+        <span>−1</span>
+        <div style="flex:1;height:8px;border-radius:9px;background:linear-gradient(90deg,#ef4444,var(--card) 50%,#94467f)"></div>
+        <span>+1</span>
+        <span>Pearson r</span>
+      </div>
+    </div>
+    <div class="c">
+      <h3>Indicator vs Political Stability
+        <select id="ind" style="margin-left:8px">
+          <option value="inf">Inflation</option>
+          <option value="unemp">Unemployment</option>
+          <option value="gdp">GDP per capita</option>
+          <option value="pop">Population</option>
+        </select>
+      </h3>
+      <div class="cv"><canvas id="c-sc"></canvas></div>
+    </div>
+  </div>
+  <div class="g g21">
+    <div class="c">
+      <h3>Year-on-Year Change in Stability</h3>
+      <div class="cv"><canvas id="c-yoy"></canvas></div>
+    </div>
+    <div class="c">
+      <h3>Risk Mix <span class="mu">(latest year)</span></h3>
+      <div class="cv"><canvas id="c-dn"></canvas></div>
+    </div>
+  </div>
+  <div class="c g">
+    <h3>Stability Heatmap <span class="mu">(country × year · click a name to open)</span></h3>
+    <div id="sh" style="overflow-x:auto"></div>
+  </div>
+  <div class="c">
+    <h3>Key Observations</h3>
+    <ul id="obs"></ul>
+  </div>
+</section>

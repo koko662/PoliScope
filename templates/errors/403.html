@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PoliScope | 403 - Access Forbidden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;600&family=Jura:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/tokens.css' %}">
+  <link rel="stylesheet" href="{% static 'css/pages/page_error.css' %}">
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-card">
+      <div class="error-code" style="color: var(--wa);">403</div>
+      <h1 class="error-title">Access Forbidden</h1>
+      <p class="error-desc">You do not possess the necessary security clearance or credentials to access this analytical resource or administrative console.</p>
+      <div class="error-actions">
+        <a href="/" class="error-btn-primary">Return to Dashboard</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{% load static %}
+<section class="page" id="p-method">
+  <div class="hint">
+    <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    <span>How the data and models work, and what the results can and cannot tell you.</span>
+  </div>
+  <div class="g g4" id="msum"></div>
+  <div class="g g3">
+    <div class="c">
+      <h3>Data Sources</h3>
+      <ul>
+        <li><b>WGI</b> – stability score (what we predict)</li>
+        <li><b>WDI</b> – GDP/capita, inflation, unemployment, population</li>
+        <li><b>Conflict events</b> – protests, riots, battles (optional)</li>
+      </ul>
+    </div>
+    <div class="c">
+      <h3>Modelling Approach</h3>
+      <ul>
+        <li>Uses this year's data to predict next year</li>
+        <li id="m-train-window">Temporal train/test evaluation split</li>
+        <li>Linear Regression (baseline) vs Random Forest &amp; Gradient Boosting</li>
+        <li>Scored with MAE, RMSE and R²</li>
+        <li>Shows which indicators matter most</li>
+      </ul>
+    </div>
+    <div class="c">
+      <h3>Assumptions &amp; Limitations</h3>
+      <ul>
+        <li>WGI scores are based on surveys</li>
+        <li>Missing data is filled in or left out</li>
+        <li>Sudden events (coups, wars) cannot be predicted</li>
+        <li>Results are probabilities and signals, not certainties</li>
+      </ul>
+    </div>
+  </div>
+  <div class="c g">
+    <h3>System Workflow</h3>
+    <div class="wf">
+      <div>Data</div>
+      <div>Preprocessing</div>
+      <div>EDA</div>
+      <div>Feature Eng.</div>
+      <div>ML Training</div>
+      <div>Evaluation</div>
+      <div>Prediction</div>
+      <div class="h">Dashboard ← Live</div>
+    </div>
+  </div>
+  <div class="c">
+    <h3>Backend Integration Plan</h3>
+    <div class="mu">
+      All data and inference are orchestrated via Django REST endpoints (<code>/api/countries/</code>, <code>/api/predict/</code>, <code>/api/upload/</code>). 
+      The modular architecture ensures seamless interchangeability between scikit-learn models and client-side visualization.
+    </div>
+  </div>
+</section>

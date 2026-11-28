@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PoliScope | Analyst Sign In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600&family=Jura:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/tokens.css' %}">
+  <link rel="stylesheet" href="{% static 'css/pages/page_auth.css' %}">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+            <path d="M2 12h20"></path>
+          </svg>
+        </div>
+        <span>PoliScope</span>
+      </div>
+      <h1 class="auth-title">Sign In</h1>
+      <p class="auth-subtitle">Access macro-political stability datasets and predictive simulation tools.</p>
+
+      <form method="post" action="{% url 'login' %}" class="auth-form">
+        {% csrf_token %}
+        <div class="auth-group">
+          <label for="username">Username or Email</label>
+          <input type="text" id="username" name="username" required autocomplete="username">
+        </div>
+        <div class="auth-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required autocomplete="current-password">
+        </div>
+        <div class="auth-actions">
+          <button type="submit" class="auth-submit-btn">Sign In</button>
+        </div>
+      </form>
+
+      <div class="auth-footer">
+        <span>Need credentials? <a href="#">Contact system administrator</a></span>
+      </div>
+    </div>
+  </div>
+  <script src="{% static 'js/pages/page_auth.js' %}"></script>
+</body>
+</html>

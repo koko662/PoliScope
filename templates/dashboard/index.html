@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+  {% include 'dashboard/page_global.html' %}
+  {% include 'dashboard/page_explorer.html' %}
+  {% include 'dashboard/page_trends.html' %}
+  {% include 'dashboard/page_predict.html' %}
+  {% include 'dashboard/page_compare.html' %}
+  {% include 'dashboard/page_eval.html' %}
+  {% include 'dashboard/page_data.html' %}
+  {% include 'dashboard/page_method.html' %}
+
+  <footer class="ft">
+    <span class="ft-brand">PoliScope</span>
+    <span class="ft-sep">&middot;</span>
+    <span id="ft-src">Live DB · 43 nations 1996&ndash;2024</span>
+    <span class="ft-sep">&middot;</span>
+    <button class="ft-help-btn" id="ft-help" title="View keyboard shortcuts (?)">press <kbd>?</kbd> for shortcuts</button>
+  </footer>
+{% endblock %}

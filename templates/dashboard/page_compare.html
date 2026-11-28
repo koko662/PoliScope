@@ -1,0 +1,23 @@
+{% load static %}
+<section class="page" id="p-compare">
+  <div class="hint">
+    <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    <span>Compare up to 4 countries. Green = best value.</span>
+  </div>
+  <div class="c g"><div class="cp-bar" id="cp-bar"></div></div>
+  <div class="g-insight" id="cp-v" aria-live="polite"></div>
+  <div class="g g21">
+    <div class="c">
+      <h3>Stability over time</h3>
+      <div class="cv"><canvas id="c-cpl"></canvas></div>
+    </div>
+    <div class="c">
+      <h3>Profile <span class="mu">(percentile vs all countries)</span></h3>
+      <div class="cv"><canvas id="c-cpr"></canvas></div>
+    </div>
+  </div>
+  <div class="c">
+    <h3>Side by side <span class="mu">(latest year)</span></h3>
+    <div class="scroll"><table class="cp-t" id="cp-t"></table></div>
+  </div>
+</section>

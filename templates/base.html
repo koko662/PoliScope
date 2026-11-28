@@ -1,0 +1,66 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block title %}PoliScope | Macro-Political Instability Predictor{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Jura:wght@300..700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <!-- Core Design Tokens and Global Styles -->
+  <link rel="stylesheet" href="{% static 'css/tokens.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/layout.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/components.css' %}?v=2.1">
+
+  <!-- Modular Page Styles -->
+  <link rel="stylesheet" href="{% static 'css/pages/page_global.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_explorer.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_trends.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_predict.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_compare.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_eval.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_data.css' %}?v=2.1">
+  <link rel="stylesheet" href="{% static 'css/pages/page_method.css' %}?v=2.1">
+
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+  <a class="skip" href="#" id="skp">Skip to content</a>
+  <!-- Global scroll progress indicator -->
+  <div id="sp"></div>
+
+  {% include 'includes/sidebar.html' %}
+
+  <main>
+    {% include 'includes/header.html' %}
+    {% block content %}{% endblock %}
+    {% include 'includes/settings_modal.html' %}
+  </main>
+
+  <!-- Back to top floating trigger -->
+  <button id="top" aria-label="Back to top">
+    <svg class="ic" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>
+  </button>
+
+  <!-- Global Core State and Charts Architecture -->
+  <script src="{% static 'js/state.js' %}?v=2.4"></script>
+  <script src="{% static 'js/api.js' %}?v=2.4"></script>
+  <script src="{% static 'js/charts.js' %}?v=2.4"></script>
+  <script src="{% static 'js/main.js' %}?v=2.4"></script>
+
+  <!-- Modular Page Controllers -->
+  <script src="{% static 'js/pages/page_global.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_explorer.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_trends.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_predict.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_compare.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_eval.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_data.js' %}?v=2.4"></script>
+  <script src="{% static 'js/pages/page_method.js' %}?v=2.4"></script>
+
+  {% block extra_js %}{% endblock %}
+</body>
+</html>

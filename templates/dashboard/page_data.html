@@ -1,0 +1,70 @@
+{% load static %}
+<section class="page" id="p-data">
+  <div class="c g">
+    <h3>Automated Pipeline <span class="mu">Data → Preprocessing → EDA → Feature Eng. → ML → Evaluation → Prediction → Dashboard</span></h3>
+    <div class="wf" id="pl"></div>
+    <div class="bar" style="margin-top:14px"><i id="plb" style="width:0"></i></div>
+    <div class="mu" id="pls">Upload your CSV files, then press Run Pipeline.</div>
+  </div>
+  <div class="g g21">
+    <div class="c">
+      <h3>1 · Upload Data</h3>
+      <div class="fld" style="margin-bottom:12px">
+        <label style="font-size:12px;color:var(--mu);display:flex;justify-content:space-between">
+          <span>Target Country (if CSV lacks country column)</span>
+          <span class="mu" style="font-size:11px">Auto-detected from filename</span>
+        </label>
+        <select id="up-target-c" style="width:100%;padding:6px 10px;border-radius:6px;background:rgba(255,255,255,0.04);color:var(--tx);border:1px solid rgba(255,255,255,0.1)">
+          <option value="auto">Auto-detect from file name & columns (Default)</option>
+        </select>
+      </div>
+      <div id="dz">
+        <div style="margin-bottom:8px">
+          <svg class="ic" style="width:34px;height:34px;color:var(--ac)" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/></svg>
+        </div>
+        <b>Drop CSV files here</b> or click to browse
+        <div class="mu">You can add many files. They are joined by Country Code + Year.</div>
+        <input type="file" id="fin" multiple accept=".csv,.tsv,.txt" hidden>
+      </div>
+      <div id="fl"></div>
+      <div class="pl-actions">
+        <button class="btn" id="runpl" disabled>
+          <svg class="ic" viewBox="0 0 24 24" style="fill:currentColor"><path d="M6 4l14 8-14 8z"/></svg> Run Pipeline
+        </button>
+        <button class="ib" id="rstd" title="Reset to database baseline">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg> Reset to baseline
+        </button>
+      </div>
+    </div>
+    <div class="c">
+      <h3>Accepted formats</h3>
+      <div class="mu">
+        <b>A) World Bank download (wide)</b><br>
+        Country Name, Country Code, Series Name, Series Code, 1996 [YR1996], 1997 …<br><br>
+        <b>B) Tidy / long</b><br>
+        country_code, country, year, political_stability, gdp_per_capita, inflation, unemployment, population<br><br>
+        Blank or <code>..</code> values count as missing. Totals like “World” are skipped.
+      </div>
+      <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+        <a href="/api/export/csv/" class="pill" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600" download title="Export entire active database as clean CSV">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download Full Database CSV
+        </a>
+        <a href="/api/export/csv/?sample=1" class="pill" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none" download title="Download starter template to test upload">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Download Sample Template
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="g g2">
+    <div class="c">
+      <h3>Pipeline Log</h3>
+      <pre id="lg">Waiting for data…</pre>
+    </div>
+    <div class="c">
+      <h3>Data Profile</h3>
+      <div id="prof"></div>
+    </div>
+  </div>
+</section>

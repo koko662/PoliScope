@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PoliScope | 500 - Server Error</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;600&family=Jura:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/tokens.css' %}">
+  <link rel="stylesheet" href="{% static 'css/pages/page_error.css' %}">
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-card">
+      <div class="error-code" style="color: var(--bad);">500</div>
+      <h1 class="error-title">Internal System Failure</h1>
+      <p class="error-desc">An unexpected computational or database exception occurred while processing statistical indicators. The analytics engine has logged this event.</p>
+      <div class="error-actions">
+        <a href="/" class="error-btn-primary">Return to Dashboard</a>
+        <a href="javascript:location.reload()" class="error-btn-secondary">Retry Action</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

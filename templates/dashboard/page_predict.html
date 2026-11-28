@@ -1,0 +1,121 @@
+{% load static %}
+<section class="page" id="p-predict">
+  <div class="g g3" style="grid-template-columns:1fr 1.2fr 1fr">
+    <div class="c">
+      <h3>Context Panel</h3>
+      <div class="fld"><label>Country (use search bar)</label><b id="pd-c"></b></div>
+      <div class="fld">
+        <label>Prediction year</label>
+        <select id="py"></select>
+      </div>
+      <div class="fld">
+        <label>Model</label>
+        <select id="pm">
+          <option>Random Forest</option>
+          <option>Gradient Boosting</option>
+          <option>Linear Regression</option>
+        </select>
+      </div>
+      <label class="mu"><input type="checkbox" id="sc"> Try a what-if scenario</label>
+      <div class="pre" id="pre" role="group" aria-label="Scenario presets">
+        <button class="pill" style="--c:var(--bad)" data-v="4,5,-12">Recession</button>
+        <button class="pill" style="--c:var(--wa)" data-v="12,2,-6">Inflation shock</button>
+        <button class="pill" style="--c:var(--ok)" data-v="-2,-2,10">Strong growth</button>
+        <button class="pill" data-v="0,0,0">Neutral</button>
+      </div>
+      <div id="scp" style="display:none;margin:10px 0">
+        <div class="mu">Inflation shift: <b id="s1v">0</b> pp</div>
+        <input type="range" id="s1" min="-10" max="20" value="0" style="width:100%">
+        <div class="mu">Unemployment shift: <b id="s2v">0</b> pp</div>
+        <input type="range" id="s2" min="-5" max="10" value="0" style="width:100%">
+        <div class="mu">GDP per capita change: <b id="s3v">0</b>%</div>
+        <input type="range" id="s3" min="-30" max="30" value="0" style="width:100%">
+      </div>
+      <button class="btn" id="run" style="margin-top:8px">
+        <svg class="ic" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg> Run Prediction
+      </button>
+      <button class="pill" id="pin" style="margin-top:8px;width:100%;justify-content:center">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Pin result to compare
+      </button>
+      <button class="pill" id="pred-dossier" style="margin-top:8px;width:100%;justify-content:center" title="Open complete country intelligence dossier">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Intelligence Dossier (PDF)
+      </button>
+    </div>
+    <div class="c">
+      <h4>Predicted Stability Score</h4>
+      <div class="big" id="ps" style="font-size:54px">—</div>
+      <span class="b" id="pr">Not run yet</span>
+      <div class="gauge"><b id="gm" style="left:50%"></b></div>
+      <div class="mu" style="display:flex;justify-content:space-between">
+        <span>−2.5 unstable</span><span>0</span><span>+2.5 stable</span>
+      </div>
+      <div class="mu" id="pn" style="margin-top:10px"></div>
+      <div id="p-ci" style="margin-top:12px;padding:8px 12px;background:rgba(255,255,255,0.03);border-radius:6px;font-size:12px;border:1px solid rgba(255,255,255,0.08);display:none;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="color:var(--mu)">90% Confidence Interval</span>
+          <b id="p-ci-bounds" style="color:var(--tx)">—</b>
+        </div>
+        <div style="color:var(--mu);font-size:11px;margin-top:3px" id="p-ci-note">Empirical tree-variance bounds across 100 estimators</div>
+      </div>
+    </div>
+    <div class="c">
+      <h3>Feature Importance</h3>
+      <div id="fi"></div>
+    </div>
+  </div>
+  <div class="g g2">
+    <div class="c">
+      <h3>Model Interpretation</h3>
+      <div id="pi" class="mu" style="font-size:14px;color:var(--tx)"></div>
+    </div>
+    <div class="c">
+      <h3>Risk Thresholds</h3>
+      <ul>
+        <li><span class="b bad">High Risk</span> score &lt; <span id="t1"></span></li>
+        <li><span class="b wa">Moderate Risk</span> between thresholds</li>
+        <li><span class="b ok">Low Risk</span> score ≥ <span id="t2"></span></li>
+      </ul>
+      <div class="mu">Scores run from −2.5 to +2.5.</div>
+    </div>
+  </div>
+  <div class="g g2">
+    <div class="c">
+      <h3>What Drives This Forecast <span class="mu">(illustrative)</span></h3>
+      <div class="cv"><canvas id="c-dr"></canvas></div>
+    </div>
+    <div class="c">
+      <h3>Top 10 Highest-Risk Forecasts</h3>
+      <div class="cv"><canvas id="c-t10"></canvas></div>
+    </div>
+  </div>
+  <div class="c g">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+      <h3 style="margin:0">3-Year Multi-Step Trajectory <span class="mu">(Recursive Auto-Regressive Forecast)</span></h3>
+      <div class="mu" style="font-size:12px;" id="traj-summary">Shaded confidence bounds expand dynamically over forecast horizon</div>
+    </div>
+    <div class="g g3" id="traj-cards" style="margin-bottom:14px;">
+      <!-- Populated dynamically: Step 1 (t+1), Step 2 (t+2), Step 3 (t+3) -->
+    </div>
+    <h3>Past scores and forecast <span class="mu">(last 15 years + 3 ahead · shaded = 90% confidence bounds)</span></h3>
+    <div class="cv"><canvas id="c-fc"></canvas></div>
+  </div>
+  <div class="c g" id="pin-c">
+    <h3>Pinned scenarios <span class="mu" id="pin-n"></span>
+      <span class="tools" style="opacity:1">
+        <button class="tl" id="pin-csv">Copy CSV</button>
+        <button class="tl" id="pin-clr">Clear</button>
+      </span>
+    </h3>
+    <div class="scroll"><table id="pin-t"></table></div>
+  </div>
+  <div class="c">
+    <h3>All-Country Forecast <input type="text" id="bf" placeholder="Filter…" style="float:right;width:150px"></h3>
+    <div class="tabs" id="rk" style="margin:0 0 10px">
+      <button data-k="all" class="on">All</button>
+      <button data-k="bad">High risk</button>
+      <button data-k="wa">Moderate</button>
+      <button data-k="ok">Low risk</button>
+    </div>
+    <div class="scroll"><table id="bt"></table></div>
+  </div>
+</section>
